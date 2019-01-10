@@ -1,2 +1,2 @@
 ![image](https://user-images.githubusercontent.com/26174810/50952987-201c9d80-1456-11e9-9162-08ed848beab0.png)
-So here's the simulator that I threw together over the last couple of weeks. I'm not likely to have much time to do updates for awhile now that classes have begun.
+The simulator that I put together over the last two of weeks is ready for use. I'm not likely to have much time to do much more work on it now that classes have begun, but it seems to work fine.
