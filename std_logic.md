@@ -1,4 +1,4 @@
-std_logic from VHDL defines 9 levels of logic, seven of which can be organized into a table according to their strength and value. These values are likely to be encountered often
+std_logic defines 9 levels of logic, seven of which can be organized into a table according to their strength and value. These values are likely to be encountered often
 
 | Color (value)    | Strong | Weak | No signal |
 | ---------------- |:------:|:----:|:---------:|
@@ -18,4 +18,7 @@ In additional to std_logic values, I define my own weak set of signals for the p
 | Orange (unknown) | X      | W    | M      | Z         |
 | Black (low)      | 0      | L    | N      |           |
 
-
+***
+std_logic is defined by the IEEE 1164 standard, which was standardized by the IEEE
+(Institute of Electrical and Electronics Engineers) for the support of VHDL language
+(VHSIC (Very High Speed Integrated Circuit) Hardware Description Language).
