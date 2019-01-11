@@ -2,6 +2,9 @@
 Here's the simulator that I put together over the last two of weeks, ready to use.
 
 It uses std_logic values, plus weaker than weak Yes/No/Maybe values.
+=html
+<table border><tr><td>x</td></table>
 |This|       |
 |is  |       |
 |a   | table |
+=end
