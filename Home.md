@@ -22,7 +22,7 @@ RAM, ROM, flip-flops, latched buffers for one or more bits are included, along w
 ## Combinatorial logic components
 
 Multiplexers, demultiplexers, a decoder, an adder, and a [[sixteen-function ALU]] are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
-
+![image](https://user-images.githubusercontent.com/26174810/51023138-4449ae80-152a-11e9-8f42-5823109b0456.png)
 ## Timing components
 
 An edge triggered counter and an edge-triggered ring counter
