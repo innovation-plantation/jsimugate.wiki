@@ -14,7 +14,7 @@ And, or, not, nand, nor, xor, xnor, buffer, three-state buffer, and majority gat
 ## Discrete components
 
 NPN and PNP transistors, diodes, pull-up and pull-down resistors, voltage source and ground are all available.
-
+![image](https://user-images.githubusercontent.com/26174810/51022444-4f034400-1528-11e9-8421-93d5baa9cf13.png)
 ## Memory components
 
 RAM, ROM, flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. Except for the register file, RAM, and ROM, all can be adjusted to custom size.
