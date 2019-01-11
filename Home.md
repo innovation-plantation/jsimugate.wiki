@@ -27,7 +27,7 @@ Multiplexers, demultiplexers, a decoder, an adder, and a [[sixteen-function ALU]
 
 An edge triggered counter and an edge-triggered ring counter
 are provided along with a clock with a frequency that can be customized.  
-
+![image](https://user-images.githubusercontent.com/26174810/51023513-321c4000-152b-11e9-8d27-c868d2bdfebd.png)
 ## I/O components
 
 Input and output pin connectors and a character output device are provided.
