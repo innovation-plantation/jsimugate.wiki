@@ -32,3 +32,4 @@ are provided along with a clock with a frequency that can be customized.
 ## I/O components
 
 Input and output pin connectors and a character output device are provided.
+![image](https://user-images.githubusercontent.com/26174810/51024395-858f8d80-152d-11e9-8aed-a4742a7a8bc6.png)
