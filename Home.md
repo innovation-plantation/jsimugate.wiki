@@ -1,5 +1,5 @@
 # jSimugate
-Here's the jsimugate simulator that I put together during the [[two weeks]] leading up to the Spring 2018 semester, ready to use. It uses [[std_logic]] values, plus weaker than weak Yes/No/Maybe values.
+Here's the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use. It uses [[std_logic]] values, plus weaker than weak Yes/No/Maybe values.
 
 To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. To invert an input or output, click where the bubble is or should be. 
 
