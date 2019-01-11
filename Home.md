@@ -26,7 +26,8 @@ Multiplexers, demultiplexers, a decoder, an adder, and a [[sixteen-function ALU]
 ## Clock and counter components
 
 An edge triggered counter and an edge-triggered ring counter
-are provided along with a clock with a frequency that can be customized.  
+are provided along with a clock with a frequency that can be customized to 
+support the desired number of bits.  
 
 ![image](https://user-images.githubusercontent.com/26174810/51023598-5ed05780-152b-11e9-9306-5689bd4d4641.png)
 ## I/O components
