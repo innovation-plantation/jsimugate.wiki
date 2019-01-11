@@ -2,6 +2,7 @@
 Here's the simulator that I put together over the last two of weeks, ready to use.
 
 It uses std_logic values, plus weaker than weak Yes/No/Maybe values.
+
 | Strong | Weak | Weaker | No signal |
 | 1 | H | Y |   |
 | X | W | M | Z |
