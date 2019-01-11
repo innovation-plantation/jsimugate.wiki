@@ -2,6 +2,8 @@
 
 There are 16 functions in the ALU as follows:
 
+        FUNCTION( affects-carry flag? , function ) /// select bits
+
         CLR(true, (a, b) -> 0), ///////////// 0 0 0 0
         AND(false, (a, b) -> a & b), //////// 0 0 0 1
         XOR(false, (a, b) -> a ^ b), //////// 0 0 1 0
@@ -20,4 +22,4 @@ There are 16 functions in the ALU as follows:
         INC(true, (a, b) -> a + 1), ///////// 0 1 0 0
         NEG(true, (a, b) -> -a), //////////// 0 1 0 1
         DEC(true, (a, b) -> a - 1), ///////// 0 1 1 0
-        XFER(false, (a, b) -> a), /////////// 1 1 1
+        XFER(false, (a, b) -> a), /////////// 1 1 1 1
