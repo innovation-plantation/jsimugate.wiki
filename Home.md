@@ -17,8 +17,8 @@ NPN and PNP transistors, diodes, pull-up and pull-down resistors, voltage source
 ![image](https://user-images.githubusercontent.com/26174810/51022444-4f034400-1528-11e9-8421-93d5baa9cf13.png)
 ## Memory components
 
-RAM, ROM, flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. Except for the SR, register file, RAM, and ROM, all can be adjusted to custom size.
-
+RAM, ROM, flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The level triggered and edge triggered D flip-flops can be adjusted to custom size data latches.
+![image](https://user-images.githubusercontent.com/26174810/51022892-92aa7d80-1529-11e9-8ce9-8a1c24b1223c.png)
 ## Combinatorial logic components
 
 Multiplexers, demultiplexers, a decoder, an adder, and a [[sixteen-function ALU]] are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
