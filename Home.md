@@ -1,1 +1,30 @@
-Here's the simulator that I put together over [[two weeks]], ready to use. It uses [[std_logic]] values, plus weaker than weak Yes/No/Maybe values.
+Here's the simulator that I put together during the [[two weeks]] leading up to the Spring 2018 semester, ready to use. It uses [[std_logic]] values, plus weaker than weak Yes/No/Maybe values.
+
+To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. To invert an input or output, click where the bubble is or should be. 
+
+Parts are generally provided in push-pull (CMOS), TTL, open-collector and less common technologies. Right-click parts to change the technology.
+
+## Logic gates
+
+And, or, not, nand, nor, xor, xnor, buffer, three-state buffer, and majority gates are supported. All can be adjusted to any number of inputs.
+
+## Discrete components
+
+NPN and PNP transistors, diodes, pull-up and pull-down resistors, voltage source and ground are all available.
+
+## Memory components
+
+RAM, ROM, flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. Except for the register file, RAM, and ROM, all can be adjusted to custom size.
+
+## Combinatorial logic components
+
+Multiplexers, demultiplexers, a decoder, an adder, and a sixteen-function ALU are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
+
+## Timing components
+
+An edge triggered counter and an edge-triggered ring counter
+are provided along with a clock with a frequency that can be customized.  
+
+## I/O components
+
+Input and output pin connectors and a character output device are provided.
