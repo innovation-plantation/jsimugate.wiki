@@ -1,5 +1,5 @@
 # jSimugate
-Here's the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use. It uses [[std_logic]] values, plus weaker than weak Yes/No/Maybe values.
+Here's the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use. 
 
 To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. To invert an input or output, click where the bubble is or should be. 
 
@@ -16,7 +16,7 @@ And, or, not, nand, nor, xor, xnor, buffer, three-state buffer, and majority gat
 NPN and PNP transistors, diodes, pull-up and pull-down resistors, voltage source and ground are all available.
 ![image](https://user-images.githubusercontent.com/26174810/51022444-4f034400-1528-11e9-8421-93d5baa9cf13.png)
 For the purpose of implementing Programmable Logic Array (PLA) circuits like the one shown above, an additional 
-extra weak set of yes/no/maybe values was added to the std_logic values otherwise used exclusively in the digital 
+extra weak set of yes/no/maybe values was added to the [[std_logic]] values otherwise used exclusively in the digital 
 logic simulation.
 ## Memory components
 
