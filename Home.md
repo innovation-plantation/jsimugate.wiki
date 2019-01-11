@@ -3,8 +3,8 @@ Here's the simulator that I put together over the last two of weeks, ready to us
 
 It uses std_logic values, plus weaker than weak Yes/No/Maybe values.
 
-|         | Strong | Weak | Weaker | No signal |
-| ------- | ------ | ---- | ------ | --------- |
-| High    | 1      | H    | Y      |           |
-| Unknown | X      | W    | M      | Z         |
-| Low     | 0      | L    | N      |           |
+|                  | Strong | Weak | Weaker | No signal |
+| ---------------- | ------ | ---- | ------ | --------- |
+| High (red)       | 1      | H    | Y      |           |
+| Unknown (orange) | X      | W    | M      | Z         |
+| Low (black)      | 0      | L    | N      |           |
