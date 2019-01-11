@@ -20,5 +20,5 @@ In additional to std_logic values, I define my own weak set of signals for the p
 
 ***
 std_logic is defined by the IEEE 1164 standard, which was standardized by the IEEE
-(Institute of Electrical and Electronics Engineers) for the support of VHDL language
+(Institute of Electrical and Electronics Engineers) for the support of VHDL
 (VHSIC (Very High Speed Integrated Circuit) Hardware Description Language).
