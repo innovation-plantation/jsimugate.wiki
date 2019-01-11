@@ -7,7 +7,7 @@ There are 16 functions in the ALU as follows:
         CLR(true, (a, b) -> 0), ///////////// 0 0 0 0
         AND(false, (a, b) -> a & b), //////// 0 0 0 1
         XOR(false, (a, b) -> a ^ b), //////// 0 0 1 0
-        OR(false, (a, b) -> a | b), ///////// 0 0 1 1,
+        OR(false, (a, b) -> a | b), ///////// 0 0 1 1
 
         ADD(true, (a, b) -> a + b), ///////// 0 1 0 0
         ADC(true, (a, b) -> a + b + 1), ///// 0 1 0 1
