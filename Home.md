@@ -4,6 +4,7 @@ Here's the jsimugate simulator that I put together during the [[two weeks]] lead
 To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. To invert an input or output, click where the bubble is or should be. 
 
 Parts are generally provided in push-pull (CMOS), TTL, open-collector and less common technologies. Right-click parts to change the technology.
+![image](https://user-images.githubusercontent.com/26174810/51021579-0d719980-1526-11e9-94ef-89e178e14ec3.png)
 
 ## Logic gates
 
