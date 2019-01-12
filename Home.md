@@ -12,6 +12,7 @@ And, or, not, nand, nor, xor, xnor, buffer, three-state buffer, and majority gat
 ![image](https://user-images.githubusercontent.com/26174810/51021239-16ae3680-1525-11e9-8569-207623d7a316.png)
 Right-click a logic gate to apply DeMorgan's Theorem on it. Not-A-And-Not-B instantly becomes A-Nor-B 
 
+![image](https://user-images.githubusercontent.com/26174810/51069403-99d99600-15d2-11e9-9d6b-c782d61448b3.png)
 ## Discrete components
 
 NPN and PNP transistors, diodes, pull-up and pull-down resistors, voltage source and ground are all available.
