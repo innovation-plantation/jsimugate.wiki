@@ -10,6 +10,7 @@ Parts are generally provided in push-pull (CMOS), TTL, open-collector and less c
 
 And, or, not, nand, nor, xor, xnor, buffer, three-state buffer, and majority gates are supported. All can be adjusted to any number of inputs.
 ![image](https://user-images.githubusercontent.com/26174810/51021239-16ae3680-1525-11e9-8569-207623d7a316.png)
+Right-click a logic gate to apply DeMorgan's Theorem on it. Not-A-And-Not-B instantly becomes A-Nor-B 
 
 ## Discrete components
 
