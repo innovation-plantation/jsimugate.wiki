@@ -37,7 +37,7 @@ support the desired number of bits.
 ![image](https://user-images.githubusercontent.com/26174810/51023598-5ed05780-152b-11e9-9306-5689bd4d4641.png)
 ## I/O components
 
-In addition to input and output pin connectors,
+In addition to a seven segment display with a seven segment decoder,
 a keyboard and a character output device are provided.
 
-![image](https://user-images.githubusercontent.com/26174810/51082401-3de24080-16aa-11e9-8b4d-2ff5ecc3e003.png)
+![image](https://user-images.githubusercontent.com/26174810/51083201-0aa7ad80-16ba-11e9-93c0-6346b1430110.png)
