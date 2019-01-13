@@ -38,4 +38,5 @@ support the desired number of bits.
 ## I/O components
 
 Input and output pin connectors and a character output device are provided.
-![image](https://user-images.githubusercontent.com/26174810/51024395-858f8d80-152d-11e9-8aed-a4742a7a8bc6.png)
+
+![image](https://user-images.githubusercontent.com/26174810/51082401-3de24080-16aa-11e9-8b4d-2ff5ecc3e003.png)
