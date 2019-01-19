@@ -8,5 +8,5 @@ On the NPN transistor, which is used most often, the arrow is pointing from the 
 
 On a PNP transistor, polarities are all reversed, the arrow is pointing from the base to the emitter. The emitter is normally tied to the positive voltage supply, which is switched on when the base is low so that the collector behaves as if it is shorted directly to the voltage supply. When the base is not low, the collector behaves as if it is not connected.
 
-Trivia: What makes the emitter behave differently from the collector is that the emitter is more heavily doped than the collector.  
+Trivia: Transistors are made by putting positive and negatively doped materials together. Where the two types meet is called a junction. NPN uses positively doped base, and negatively doped emitter and collector. PNP is just the opposite.  What makes the emitter behave differently from the collector is that the emitter is more heavily doped than the collector.  
 
