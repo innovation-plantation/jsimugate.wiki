@@ -15,11 +15,11 @@ Two other signal values, cyan-colored "U" is for uninitialized values, and green
 
 In additional to std_logic values, I define my own weak set of signals for the purposes of designing PLA circuits with weaker pulled down signals than the corresponding pull-up circuits (or vice-versa) organized as follows:
 
-| Color (value)    | Strong | Weak | Weaker* | No signal |
-| ---------------- |:------:|:----:|:------:|:---------:|
-| Red (high)       | 1      | H    | Y      |           |
-| Orange (unknown) | X      | W    | M      | Z         |
-| Black (low)      | 0      | L    | N      |           |
+| Color (value)    | Strong | Weak | Weaker* | No signal  |
+| ---------------- |:------:|:----:|:-------:|:----------:|
+| Red (high)       | 1      | H    | Y       |            |
+| Orange (unknown) | X      | W    | M       | Z (purple) |
+| Black (low)      | 0      | L    | N       |            |
 
 *Weaker signals are non-standard
 
