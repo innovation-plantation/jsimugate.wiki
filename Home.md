@@ -20,6 +20,9 @@ NPN and PNP [[transistors]], diodes, pull-up and pull-down resistors, voltage so
 For the purpose of implementing Programmable Logic Array (PLA) circuits like the one shown above, an additional 
 extra weak set of yes/no/maybe values was added to the [[std_logic]] values otherwise used exclusively in the digital 
 logic simulation.
+
+The polarity of diodes, transistors, pullup/pulldown and voltage source/ground can all be reversed through the context menu 
+![image](https://user-images.githubusercontent.com/26174810/51772474-2898e900-2090-11e9-925f-1c3d7d18be3a.png)
 ## Memory components
 
 RAM, [[ROM]], flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The level triggered and edge triggered D flip-flops can be adjusted to custom size data latches.
