@@ -1,1 +1,3 @@
-The signal supplied by a pullup or pulldown resistor can be weakened by pressing - while the part is selected. A non-standard logic value of Y for yes, N for no, or M for maybe is output, and its ultra-weak strength is indicated with ultra-thin wires and resistors in the drawing. 
+The signal supplied by a pullup or pulldown resistor can be weakened by pressing the minus sign - while the part is selected. A non-standard logic value of Y for yes, N for no, or M for maybe is output, and its ultra-weak strength is indicated with ultra-thin wires and resistors in the drawing. 
+
+A weak pullup or pulldown signal can be strengthened by pressing the plus sign + while the part is selected. 
