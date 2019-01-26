@@ -12,4 +12,4 @@ Otherwise, the collector acts as if it is disconnected, as indicated by the purp
 
 The transistors in this simulation all have resistors connected to the base. In a real circuit, a 10K value resistor could be used there to protect the base from strong signals.
 
-2N3904 is a common NPN switching transistor. 2N3906 is a common PNP switching transistor. 
+2N3904 is a NPN switching transistor that could be used. 2N3906 is the corresponding PNP switching transistor. 
