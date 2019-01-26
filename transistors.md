@@ -9,3 +9,5 @@ In simulation, the arrow is colored according to the signals on the base and emi
 Otherwise, the collector acts as if it is disconnected, as indicated by the purple color within the circle, representing
 "Z" (not-connected) signal on the collector leg.
 ![image](https://user-images.githubusercontent.com/26174810/51784201-53fbf200-20e9-11e9-9900-fe36ebfa191f.png)
+
+The transistors in this simulation all have resistors connected to the base. In a real circuit, a 10K value resistor could be used there to protect the base from strong signals.
