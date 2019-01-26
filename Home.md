@@ -15,7 +15,7 @@ Right-click a logic gate to apply DeMorgan's Theorem on it. Not-A-And-Not-B inst
 ![image](https://user-images.githubusercontent.com/26174810/51069403-99d99600-15d2-11e9-9d6b-c782d61448b3.png)
 ## Discrete components
 
-NPN and PNP [[transistors]], diodes, pull-up and pull-down resistors, voltage source and ground are all available.
+NPN and PNP [[transistors]], diodes, [[pull-up and pull-down resistors]], voltage source and ground are all available.
 ![image](https://user-images.githubusercontent.com/26174810/51022444-4f034400-1528-11e9-8421-93d5baa9cf13.png)
 For the purpose of implementing Programmable Logic Array (PLA) circuits like the one shown above, an additional 
 extra weak set of yes/no/maybe values was added to the [[std_logic]] values otherwise used exclusively in the digital 
