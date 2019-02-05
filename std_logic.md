@@ -31,7 +31,7 @@ Two other signal values, cyan-colored "U" is for uninitialized values, and green
 
 ## Augmented std_logic values
 
-In additional to std_logic values, I define my own weak set of signals for the purposes of designing PLA circuits with weaker pulled down signals than the corresponding pull-up circuits (or vice-versa) organized as follows:
+In additional to std_logic values, I define my own weak set of signals for the purposes of designing Programmable Logic Array (PLA) circuits with weaker pulled down signals than the corresponding pull-up circuits (or vice-versa) organized as follows:
 
 | Color (value)    | Strong | Weak | Weaker* | No signal  |
 | ---------------- |:------:|:----:|:-------:|:----------:|
@@ -40,6 +40,8 @@ In additional to std_logic values, I define my own weak set of signals for the p
 | Black (low)      | 0      | L    | N       |            |
 
 *Weaker signals are non-standard
+
+![image](https://user-images.githubusercontent.com/26174810/52251096-412ead80-289f-11e9-96de-32d45c8e4ffe.png)
 
 ***
 std_logic is defined by the IEEE 1164 standard, which was standardized by the IEEE
