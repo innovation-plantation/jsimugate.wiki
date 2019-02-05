@@ -3,9 +3,6 @@ Here's the jsimugate simulator that I put together during the [[two weeks]] lead
 
 To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. To invert an input or output, click where the bubble is or should be. 
 
-Parts are generally provided in push-pull (CMOS), TTL, open-collector and less common technologies. Right-click parts to change the [[technology]].
-![image](https://user-images.githubusercontent.com/26174810/51021579-0d719980-1526-11e9-94ef-89e178e14ec3.png)
-
 ## Logic gates
 
 And, or, not, nand, nor, xor, xnor, buffer, three-state buffer, and majority gates are supported. All can be adjusted to the desired number of inputs (press + or - while the part to be adjusted is selected).
@@ -23,7 +20,13 @@ extra weak set of yes/no/maybe values was added to the [[std_logic]] values othe
 logic simulation.
 
 The polarity of diodes, transistors, pullup/pulldown and voltage source/ground can all be reversed through the context menu 
+
 ![image](https://user-images.githubusercontent.com/26174810/51964877-f37ff400-240b-11e9-824a-464750296d57.png)
+
+Parts are generally provided in push-pull (CMOS), TTL, open-collector and less common technologies. Right-click parts to change the [[technology]].
+
+![image](https://user-images.githubusercontent.com/26174810/51021579-0d719980-1526-11e9-94ef-89e178e14ec3.png)
+
 ## Memory components
 
 RAM, [[ROM]], flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The level triggered and edge triggered D flip-flops can be adjusted to custom size data latches.
