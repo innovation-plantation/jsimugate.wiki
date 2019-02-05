@@ -8,7 +8,11 @@ std_logic defines 9 levels of logic, seven of which can be organized into a tabl
 | Black (low)      | 0      | L    |            |
 
 1 and 0 are the positive and negative voltages of power such as a battery or the red and black wires inside the cable of a USB device. For simple circuits, you could open up the cable of a dead USB mouse and use these two wires to power a circuit. The red wire is 5 volts higher than the black wire, which is arbitrarily chosen as the reference for zero volts and called  the ground. The red wire is the source.  
-![image](https://user-images.githubusercontent.com/26174810/52250031-08d8a080-289a-11e9-9b51-7e5879f9ff81.png)
+
+Red and black lines in simulation represent these voltage connections. Purple indicates a wire that is not connected to any signal. The value is "Z" meaning "not connected", also called "floating" or "high impedance"
+
+![image](https://user-images.githubusercontent.com/26174810/52250890-198b1580-289e-11e9-81df-3e7ddce1f9a4.png)
+
 To avoid damage to equipment, these two wires should not be connected directly. In simulation, the result is a strong unknown signal shown as a heavy orange colored line, but in reality, the circuit would stop functioning correctly either temporarily or permanently. 
 
 ![image](https://user-images.githubusercontent.com/26174810/52250356-8fda4880-289b-11e9-8fab-3976e3dfe930.png)
