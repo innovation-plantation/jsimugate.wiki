@@ -25,6 +25,8 @@ A pull-up resistor (for example, brown-black-red-gold code represents 1K value) 
 
 When connecting H to 0, the result is 0. This allows switching between high and low signals by opening and closing a switch to ground. TTL Logic uses a transistor controlled by another input to do the switching. 
 
+L is like H except with reversed polarity. In other words, the pull-down resistor goes down to ground instead of up to the source voltage.
+
 Two other signal values, cyan-colored "U" is for uninitialized values, and green colored "-" is for don't care values. Neither of them should appear in circuits unless forced on input pins.  
 
 ## Augmented std_logic values
