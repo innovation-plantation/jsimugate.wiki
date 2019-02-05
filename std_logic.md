@@ -29,6 +29,8 @@ L is like H except with reversed polarity. In other words, the pull-down resisto
 
 Two other signal values, cyan-colored "U" is for uninitialized values, and green colored "-" is for don't care values. Neither of them should appear in circuits unless forced on input pins.  
 
+![image](https://user-images.githubusercontent.com/26174810/52251196-aaaebc00-289f-11e9-841a-278c89f86ded.png)
+
 ## Augmented std_logic values
 
 In additional to std_logic values, I define my own weak set of signals for the purposes of designing Programmable Logic Array (PLA) circuits with weaker pulled down signals than the corresponding pull-up circuits (or vice-versa) organized as follows:
