@@ -7,7 +7,15 @@ std_logic defines 9 levels of logic, seven of which can be organized into a tabl
 | Orange (unknown) | X      | W    | Z (purple) |
 | Black (low)      | 0      | L    |            |
 
-When a stronger and a weaker signal are connected together, the resulting signal is the stronger signal. Two signals of equal strength will result in an unknown value of the same strength, unless the two values are the same. (in that case, that same value is the resulting value)  
+1 and 0 are the positive and negative voltages of power such as a battery or the red and black wires inside the cable of a USB device. For simple circuits, you could open up the cable of a dead USB mouse and use these two wires to power a circuit. The red wire is 5 volts higher than the black wire, which is arbitrarily chosen as the reference for zero volts and called  the ground. The red wire is the source.  
+![image](https://user-images.githubusercontent.com/26174810/52250031-08d8a080-289a-11e9-9b51-7e5879f9ff81.png)
+To avoid damage to equipment, these two wires should not be connected directly. In simulation, the result is a strong unknown signal shown as a heavy orange colored line, but in reality, the circuit would stop functioning correctly either temporarily or permanently. 
+![image](https://user-images.githubusercontent.com/26174810/52250356-8fda4880-289b-11e9-8fab-3976e3dfe930.png)
+When a stronger and a weaker signal are connected together, the resulting signal is the stronger signal. Two signals of equal strength will result in an unknown value of the same strength, unless the two values are the same. (in that case, that same value is the resulting value) 
+ 
+A pull-up resistor (for example, brown-black-red-gold code represents 1K value) can be used to weaken the signal from the voltage source from "1" to a weaker H (high) signal. 
+![image](https://user-images.githubusercontent.com/26174810/52250356-8fda4880-289b-11e9-8fab-3976e3dfe930.png)
+When connecting H to 0, the result is 0. This allows switching between high and low signals by opening and closing a switch to ground. TTL Logic uses a transistor controlled by another input to do the switching. 
 
 Two other signal values, cyan-colored "U" is for uninitialized values, and green colored "-" is for don't care values. Neither of them should appear in circuits unless forced on input pins.  
 
