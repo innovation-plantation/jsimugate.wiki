@@ -14,7 +14,9 @@ To avoid damage to equipment, these two wires should not be connected directly. 
 When a stronger and a weaker signal are connected together, the resulting signal is the stronger signal. Two signals of equal strength will result in an unknown value of the same strength, unless the two values are the same. (in that case, that same value is the resulting value) 
  
 A pull-up resistor (for example, brown-black-red-gold code represents 1K value) can be used to weaken the signal from the voltage source from "1" to a weaker H (high) signal. 
-![image](https://user-images.githubusercontent.com/26174810/52250356-8fda4880-289b-11e9-8fab-3976e3dfe930.png)
+
+![image](https://user-images.githubusercontent.com/26174810/52250419-ee072b80-289b-11e9-957f-1e19ca4172bb.png)
+
 When connecting H to 0, the result is 0. This allows switching between high and low signals by opening and closing a switch to ground. TTL Logic uses a transistor controlled by another input to do the switching. 
 
 Two other signal values, cyan-colored "U" is for uninitialized values, and green colored "-" is for don't care values. Neither of them should appear in circuits unless forced on input pins.  
