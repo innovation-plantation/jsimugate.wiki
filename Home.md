@@ -1,5 +1,5 @@
 # jSimugate
-Here's the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use for [[std_logic]] simulation. 
+[Download](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar) here the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use for [[std_logic]] simulation. 
 
 To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. To invert an input or output, click where the bubble is or should be. 
 
