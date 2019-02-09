@@ -1,4 +1,4 @@
-The truth table or AND
+And truth table 
 
 | A  | B  | A and B |
 | -- | -- | ------- |
