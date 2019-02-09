@@ -1,4 +1,5 @@
 Not truth table
+
 | A  | not A |
 | -- |:--:| 
 | **0**  | 1  | 
