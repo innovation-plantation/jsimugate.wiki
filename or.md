@@ -1,6 +1,6 @@
 Or truth table 
 
-| A  | B  | A and B |
+| A  | B  | A or B |
 | -- | -- | ------- |
 | 0  | 0  | 0 |
 | 0  | 1  | 1 |
