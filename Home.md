@@ -5,7 +5,7 @@ To create a component, drag it from the parts bin. To remove it, return it to th
 
 ## Logic gates
 
-Logic gates include [[and]], [[or]], [[not]], [[nand]], [[nor]], [[xor]], [[xnor]], [[buffer]], [[three-state buffer]], and [[majority]] gates. All can be adjusted to the desired number of inputs (press + or - while the part to be adjusted is selected).
+Logic gates include [[and]], [[or]], [[not]], [[nand]], [[nor]], [[xor]], [[xnor]], [[buffer]], and [[majority]] gates. In addition to logic gates, a  [[three-state buffer]] is provided. All can be adjusted to the desired number of inputs (press + or - while the part to be adjusted is selected). 
 ![image](https://user-images.githubusercontent.com/26174810/51021239-16ae3680-1525-11e9-8569-207623d7a316.png)
 Right-click a logic gate to apply DeMorgan's Theorem on it. Not-A-And-Not-B instantly becomes A-Nor-B 
 
