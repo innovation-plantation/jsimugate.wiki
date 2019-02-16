@@ -7,7 +7,7 @@ Nand truth table
 | **1**  | **0**  | 1 |
 | **1**  | **1**  | 0 |
 
-If all of the inputs are **1**, the output is **0** (otherwise **1**).
+If all of the inputs are **1**, the output is **0** (otherwise **1**). Any combinatorial logic circuit can be constructed entirely using nand gates. 
 
 A _nand gate_ can be constructed using transistor-transistor logic, push-pull logic, or diode-transistor logic.
 
