@@ -6,3 +6,7 @@ Or truth table
 | **0**  | **1**  | 1 |
 | **1**  | **0**  | 1 |
 | **1**  | **1**  | 1 |
+
+An _or gate_ can be constructed from a _nor gate_ and a _not gate_ 
+![image](https://user-images.githubusercontent.com/26174810/52892935-6fcc4400-313b-11e9-8500-1d7dd7b965e0.png)
+
