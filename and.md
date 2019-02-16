@@ -7,5 +7,5 @@ And truth table
 | **1**  | **0**  | 0 |
 | **1**  | **1**  | 1 |
 
-An _and gate_ can be constructed from a _nand gate_ and a _not gate_.
+An _and gate_ can be constructed from a _[[nand]] gate_ and a _[[not]] gate_.
 ![image](https://user-images.githubusercontent.com/26174810/52892925-60e59180-313b-11e9-8651-313b03ce0f27.png)
