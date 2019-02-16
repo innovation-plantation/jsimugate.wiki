@@ -11,4 +11,5 @@ If all of the inputs are **1**, the output is **0** (otherwise **1**).
 
 A _nand gate_ can be constructed using transistor-transistor logic, push-pull logic, or diode-transistor logic.
 
-![image](https://user-images.githubusercontent.com/26174810/52893734-df463180-3143-11e9-8eb5-1e12bb39bf2f.png)
+
+![image](https://user-images.githubusercontent.com/26174810/52893755-1d435580-3144-11e9-8f83-faea6cfd0650.png)
