@@ -9,4 +9,4 @@ Xor truth table
 
 An _xor gate_ can be constructed from other gates such as _[[and]] gates_, _[[or]] gates_, and _[[not]] gates_ (shown as bubbles at inputs).
 
-![image](https://user-images.githubusercontent.com/26174810/52892966-bae65700-313b-11e9-874b-ffb667967268.png)
+![image](https://user-images.githubusercontent.com/26174810/52893204-08fc5a00-313e-11e9-8e7a-3c204685729a.png)
