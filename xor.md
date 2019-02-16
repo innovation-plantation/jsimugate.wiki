@@ -1,11 +1,11 @@
 Xor truth table 
 
 | A  | B  | A xor B |
-| -- | -- | ------- |
-| 0  | 0  | 0 |
-| 0  | 1  | 1 |
-| 1  | 0  | 1 |
-| 1  | 1  | 0 |
+| -- | -- |=-------=|
+| **0**  | **0**  | 0 |
+| **0**  | **1**  | 1 |
+| **1**  | **0**  | 1 |
+| **1**  | **1**  | 0 |
 
 An _xor gate_ can be constructed from other gates such as _[[and]] gates_, _[[or]] gates_, and _[[not]] gates_ (shown as bubbles at inputs).
 
