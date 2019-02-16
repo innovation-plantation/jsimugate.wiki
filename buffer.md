@@ -2,8 +2,8 @@ Buffer truth table
 
 | in  | out |
 | -- | -- | 
-| 0  | 0  | 
-| 1  | 1  | 
+| **0**  | 0  | 
+| **1**  | 1  | 
 
 A buffer strengthens the signal of its input.
 
