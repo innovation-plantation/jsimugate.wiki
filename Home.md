@@ -32,6 +32,8 @@ Parts are generally provided in push-pull (CMOS), TTL, open-collector and less c
 
 After adding a part with only one pin, such as a pull-up resistor, you can triple-click anywhere on the diagram to connect the remaining disconnected pins to duplicates of that part. You can also double-click on another pin to repeat the pattern only up to that pin. 
 
+![image](https://user-images.githubusercontent.com/26174810/53129296-4a5c8300-350b-11e9-9aeb-0c1f6e30c946.png)
+
 The same technique also works for creating groups of wires in parallel. After routing the first wire, double-click or triple-click to route additional wires in parallel. 
 
 ## Memory components
