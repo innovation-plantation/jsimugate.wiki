@@ -1,9 +1,7 @@
 # jSimugate
 [Download](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar) here the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use for [[std_logic]] simulation. 
 
-To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. Double-clicking another pin in line, or triple-clicking anywhere connects or disconnects a series of wires. (The same technique duplicates a recently added single-pin part such as an I/O connector to non-connected pins in the group)
-
-To invert an input or output, click in the place of the bubble. 
+To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects.
 
 ## Logic gates
 
@@ -32,6 +30,10 @@ Parts are generally provided in push-pull (CMOS), TTL, open-collector and less c
 
 ![image](https://user-images.githubusercontent.com/26174810/51021579-0d719980-1526-11e9-94ef-89e178e14ec3.png)
 
+After adding a part with only one pin, such as a pull-up resistor, you can triple-click anywhere on the diagram to connect the remaining disconnected pins to duplicates of that part. You can also double-click on another pin to repeat the pattern only up to that pin. 
+
+The same technique also works for creating groups of wires in parallel. After routing the first wire, double-click or triple-click to route additional wires in parallel. 
+
 ## Memory components
 
 RAM, [[ROM]], flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The level triggered and edge triggered D flip-flops can be adjusted to custom size data latches.
@@ -48,9 +50,10 @@ support the desired number of bits.
 
 ![image](https://user-images.githubusercontent.com/26174810/51023598-5ed05780-152b-11e9-9306-5689bd4d4641.png)
 ## I/O components
+ 
+The value of selected input connectors can be set to a value by typing the value, toggled (opposite value, same strength signal) by tapping the space-bar or randomly toggled in the same manner by tapping the question-mark key.
 
-In addition to a seven segment display with a seven segment decoder,
-a keyboard and a character output device are provided.
+In addition, a seven segment display with a seven segment decoder, a keyboard and a character output device are provided.
 
 ![image](https://user-images.githubusercontent.com/26174810/51083201-0aa7ad80-16ba-11e9-93c0-6346b1430110.png)
 
