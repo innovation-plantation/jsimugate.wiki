@@ -45,6 +45,11 @@ XOR
 
 ***
 
+![image](https://user-images.githubusercontent.com/26174810/53127913-9e656880-3507-11e9-92c7-5a0691f967bf.png)
+OR
+
+***
+
 ![image](https://user-images.githubusercontent.com/26174810/53126594-90621880-3504-11e9-96b6-31a3d8485aca.png)
 ADD
 
