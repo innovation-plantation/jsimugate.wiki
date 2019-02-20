@@ -2,6 +2,10 @@
 
 The simplest level-triggered flip-flop is constructed with two [[nor]] gates wired as shown. 
 
+![image](https://user-images.githubusercontent.com/26174810/53131596-4c294500-3511-11e9-8a0a-10e3c0f46db5.png)
+
+or rearranged like this.
+
 ![image](https://user-images.githubusercontent.com/26174810/53131026-d1abf580-350f-11e9-812e-60cf8e23d4d8.png)
 
 When R and S both off, the output Q remains the same value as when one of the input values was last on. When S is on, the output Q becomes set (on). When R is on, the output Q becomes reset (off). R and S are not normally both on simultaneously. 
