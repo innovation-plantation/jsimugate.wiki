@@ -10,13 +10,8 @@ Positive edge triggered D flip flop
 | **-** | **not changing** | Q<sup>prev</sup> |
 
 
-Negative edge triggered D flip flop
-
-| D | CLK | Q<sup>next</sup> |
-| :--: | :--: | :--: |
-| **0** | **↓** | 0 |
-| **1** | **↓** | 1 |
-| **-** | **not changing** | Q<sup>prev</sup> |
+(A negative edge triggered D flip flop has the same truth-table except that 
+↑ is replaced with ↓)
 
 An edge-triggered flip-flop only updates its output on the designated rising or falling edge of the clock. If it updates as the clock goes from low to high, then it is called a positive edge triggered flip flop. If it updates as the clock goes from high to low, then it is called negative edge triggered. 
 
