@@ -38,7 +38,7 @@ The same technique also works for creating groups of wires in parallel. After ro
 
 ## Memory components
 
-RAM, [[ROM]], flip-flops, latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The [[level triggered D flip-flops]] and [[edge triggered D flip-flops]] can be adjusted to custom size data latches.
+RAM, [[ROM]], [[flip-flops]], latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The [[level triggered D flip-flops]] and [[edge triggered D flip-flops]] can be adjusted to custom size data latches.
 ![image](https://user-images.githubusercontent.com/26174810/51022892-92aa7d80-1529-11e9-8ce9-8a1c24b1223c.png)
 ## Combinatorial logic components
 
