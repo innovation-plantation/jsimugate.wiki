@@ -1,7 +1,7 @@
 # jSimugate
 [Download](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar) here the jsimugate simulator that I put together during the [[two weeks]] leading to the Spring 2018 semester, ready to use for [[std_logic]] simulation. 
 
-To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. Double-clicking another pin in line, or triple-clicking anywhere connects or disconnects a series of wires. (It also duplicates addition of a single-pin part to non-connected pins in the same group)
+To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects. Double-clicking another pin in line, or triple-clicking anywhere connects or disconnects a series of wires. (The same technique duplicates a recently added single-pin part such as an I/O connector to non-connected pins in the group)
 
 To invert an input or output, click in the place of the bubble. 
 
