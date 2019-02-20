@@ -23,3 +23,5 @@ A level triggered RS flip-flop can be constructed using nand gates. This can be 
 ![image](https://user-images.githubusercontent.com/26174810/53131058-e6888900-350f-11e9-9f26-500b2daea25c.png)
 
 More advanced flip-flops can be made from level-triggered RS or SR flip-flops. The most notable variations are D flip-flops (used for capturing the value of a bit), and edge-triggered flip-flops (used for capturing data at the transition of a clock/control signal).  
+
+See [[level triggered D flip flops]] and [[[edge triggered D flip flops]]
