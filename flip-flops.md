@@ -14,7 +14,7 @@ When R and S both off, the output Q remains the same value as when one of the in
 
 The difference between an RS flip flop and a SR flip flop is that when both R and S are on simultaneously, the output Q of the RS flip-flop is reset, while the output Q of the SR flip-flop is set. Since it is unusual for R and S to both be on simultaneously, either RS or SR flip-flops can normally be  substituted for one another.  
 
-A level triggered RS flip-flop can be constructed using nand gates
+A level triggered RS flip-flop can be constructed using nand gates. This can be done by essentially performing DeMorgan's theorem to convert each gate.
 
 ![image](https://user-images.githubusercontent.com/26174810/53131058-e6888900-350f-11e9-9f26-500b2daea25c.png)
 
