@@ -1,1 +1,1 @@
-Return [[Home]] Main jSimuGate Documentation Page
+# Return [[Home]] to Main jSimuGate Documentation Page
