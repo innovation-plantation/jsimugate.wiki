@@ -26,7 +26,7 @@ There are 16 functions in the ALU as follows:
 
 ***
 
-ALU Function diagrams
+Simplified ALU Function diagrams
 
 ***
 
