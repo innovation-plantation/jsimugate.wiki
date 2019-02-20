@@ -2,6 +2,10 @@
 
 A level-triggered D flip-flop sets the output to the value of the D bit while the clock is active. 
 
+| D | CLK | Q<sup>next</sup> |
+| :--: | :--: | :--: |
+| X | 0 | Q<sup>prev</sup> |
+| X | 1 | D |
 
 A D flip-flop can be constructed from combinatorial logic and an SR (or RS) flip-flop.
 
