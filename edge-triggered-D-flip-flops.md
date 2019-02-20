@@ -6,7 +6,7 @@ An edge-triggered flip-flop only updates its output on the designated rising or 
 | :--: | :--: | :--: |
 | **0** | **↑** | 0 |
 | **1** | **↓** | 1 |
-| **-** | **...** | Q<sup>prev</sup> |
+| **-** | **not changing** | Q<sup>prev</sup> |
 
 A positive edge trigger clock input is shown with a "^" mark on the part's block diagram. A negative edge trigger clock input is shown with the same mark, but with an inverted input pin (shown as a bubble).
 
