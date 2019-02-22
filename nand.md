@@ -15,3 +15,5 @@ A _nand gate_ can be constructed using transistor-transistor logic, push-pull lo
 
 
 ![image](https://user-images.githubusercontent.com/26174810/52893755-1d435580-3144-11e9-8f83-faea6cfd0650.png)
+
+A single-input nand gate is the same as a [[not]] gate.
