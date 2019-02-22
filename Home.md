@@ -1,5 +1,5 @@
 # jSimugate
-###  [ 📥 Download here the jsimugate simulator  📥  ](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar)  Ready to use for [[std_logic]] simulation.
+###  [ 📥 Download here the jSimuGate simulator  📥  ](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar)  Ready to use for [[std_logic]] simulation.
 
 To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects.
 
