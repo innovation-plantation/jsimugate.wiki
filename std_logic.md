@@ -33,7 +33,7 @@ Two other signal values, cyan-colored "U" is for uninitialized values, and green
 
 ## More than std_logic: Augmented std_logic values
 
-In additional to std_logic values, I define my own weak set of signals for the purposes of designing Programmable Logic Array (PLA) circuits with weaker pulled down signals than the corresponding pull-up circuits (or vice-versa) organized as follows:
+In additional to std_logic values, I define my own weak set of signals for the purpose of designing Programmable Logic Array (PLA) circuits with weaker pulled down signals than the corresponding pull-up circuits (or vice-versa) organized as follows:
 
 | Color (value)    | Strong | Weak | Weaker* | No signal  |
 | ---------------- |:------:|:----:|:-------:|:----------:|
