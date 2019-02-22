@@ -2,4 +2,6 @@ The signal supplied by a pullup or pulldown resistor can be weakened by pressing
 
 A 1K value resistor (brown, black, red, gold) is typically used as a pullup resistor.
 
+![image](https://user-images.githubusercontent.com/26174810/52251096-412ead80-289f-11e9-96de-32d45c8e4ffe.png)
+
 A weak pullup or pulldown signal can be strengthened by pressing the plus sign + while the part is selected. The normal output value of a pullup resistor is H, the normal output value of a pulldown resistor is L, and the value of a wire connecting H and L signals together is W (weak indeterminate signal). 
