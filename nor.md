@@ -9,7 +9,7 @@ Nor truth table
 
 If any of the inputs are **1**, the output is **0** (otherwise **1**).
 
-Any combinatorial logic circuit can be constructed entirely using _nor gates_. 
+Any other gate, and ultimately any combinatorial logic circuit can be constructed entirely using _nor gates_. 
 
 A _nor gate_ can be constructed using transistor-transistor logic, push-pull logic, or diode-transistor logic.)
 
