@@ -13,6 +13,6 @@ Any other gate, and ultimately any combinatorial logic circuit can be constructe
 
 A _nand gate_ can be constructed using transistor-transistor logic, push-pull logic, or diode-transistor logic.
 
-![image](https://user-images.githubusercontent.com/26174810/53381217-25557f00-3914-11e9-88bd-ab3c284ede89.png)
+![image](https://user-images.githubusercontent.com/26174810/53381339-8da46080-3914-11e9-9c87-6581f0cee769.png)
 
 A single-input nand gate is the same as a [[not]] gate.
