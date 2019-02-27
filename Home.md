@@ -65,4 +65,4 @@ Text labels can be added to the drawing as if they were parts. Double-click the 
 
 ## Editing
 
-Edits to the circuit design can be undone and redone, but volatile state is lost in the process the same as if the circuit is saved and read back in. 
+Edits to a circuit design can be undone and redone, but volatile state is lost in the process the same as if the circuit is saved and read back in. 
