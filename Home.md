@@ -63,3 +63,6 @@ In addition, a seven segment display with a seven segment decoder, a keyboard an
 
 Text labels can be added to the drawing as if they were parts. Double-click the label to enter new text, just like programming the ROM components.
 
+## Editing
+
+Edits to the circuit design can be undone and redone, but volatile state is lost in the process the same as if the circuit is saved and read back in. 
