@@ -69,6 +69,8 @@ Edits to a circuit design can be undone and redone, but volatile state is lost i
 
 ## Limitations
 
-The simulator uses std_logic levels to simulate the circuit, and as such, the behavior for transistors and diodes is only approximate, suitable for PLA or simple gate design. As a result, some unrealistic behavior is possible by, for example, storing data in a loop of diodes, since no voltage drop is realized across an idealized diode in simulation.
+The simulator uses std_logic levels to simulate the circuit, and as such, the behavior for transistors and diodes is only approximate, suitable for PLA or simple gate design. 
 
-Also, scenarios exist where for example a transistor output at the collector with an unknown output that is limited to 2 values 0 or Z outputs X in simulation could prevent the output from being pulled low externally.
+As an example of unrealistic behavior, storing data in a loop of diodes can be done in simulation, since no voltage drop is realized across the idealized diodes used in simulation. Real world diodes would not have any such memory capability.
+
+In another example, a transistor output at the collector with an unknown output that is limited to 2 values 0 or Z, but simulation outputs X.  That behavior could prevent the output from being pulled low externally, where in a real circuit it could be pulled low. This affects the simplest implementation of a flip flop using transistors for push-pull logic. 
