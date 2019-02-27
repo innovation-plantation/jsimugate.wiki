@@ -66,3 +66,9 @@ Text labels can be added to the drawing as if they were parts. Double-click the 
 ## Editing
 
 Edits to a circuit design can be undone and redone, but volatile state is lost in the process the same as if the circuit is saved and read back in or copied via the clipboard. 
+
+## Limitations
+
+The simulator uses std_logic levels to simulate the circuit, and as such, the behavior for transistors and diodes is only approximate, suitable for PLA or simple gate design. As a result, some unrealistic behavior is possible by, for example, storing data in a loop of diodes, since no voltage drop is realized across an idealized diode in simulation.
+
+Also, scenarios exist where for example a transistor output at the collector with an unknown output that is limited to 2 values 0 or Z outputs X in simulation could prevent the output from being pulled low externally.
