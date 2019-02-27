@@ -15,7 +15,7 @@ When implementing a nand or nor gate, the path connecting the output to ground t
 
 Here is a nor gate implemented in push-pull logic:
 ![image](https://user-images.githubusercontent.com/26174810/53458801-8b590980-39db-11e9-8d29-e1f795bf75e8.png)
-push-pull nor
+
 
 Here is a nand gate in push-pull logic
 ![image](https://user-images.githubusercontent.com/26174810/53458937-0b7f6f00-39dc-11e9-9e07-9b4de041f4d1.png)
