@@ -13,8 +13,6 @@ A not gate can be built using a single transistor with transistor-transistor log
 
 For TTL logic, [[nand]] or [[nor]] gates can be created by adding additional transistors in series or parallel. 
 
-For push-pull logic, twice as many transistors need to be added: 
-for [[nand]] NPN transistors in series and PNP transistors in parallel. 
-For [[nor]], PNP transistors in parallel and NPN transistors in series.
+For push-pull logic, twice as many transistors need to be added.
 
 Often bubbles are added to parts to indicate inverted inputs or outputs, as if a _not_ gate were inserted at that point.
