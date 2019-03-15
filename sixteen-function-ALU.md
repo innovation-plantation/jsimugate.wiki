@@ -1,4 +1,4 @@
-# Sixteen-function Arithmetic and Logic Unit (ALU)
+# Sixteen-function Arithmetic and Logic Unit (ALU) - for jSimuGate version 0.80 and above
 
 There are 16 functions in the ALU as follows:
 
