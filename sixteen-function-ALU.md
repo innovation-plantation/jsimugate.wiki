@@ -24,11 +24,8 @@ There are 16 functions in the ALU as follows:
         DEC(true, (a, b) -> b - 1), ///////// 0 1 1 0
         XFER(false, (a, b) -> b), /////////// 1 1 1 1
 
-These functions are for jSimuGate version 0.80 and above
-Prior versions used a for the source of all single register operations instead of b.
+(These functions are for jSimuGate version 0.80 and higher)
 
-Rationale for change: Uniformity. 
-In case of instructions like SUB B, INC B, the same pin group can be used for B
 ***
 
 Simplified ALU Function diagrams
