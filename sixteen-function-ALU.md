@@ -97,12 +97,12 @@ INC
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126781-01093500-3505-11e9-881d-93e3350b0df1.png)
+![image](https://user-images.githubusercontent.com/26174810/54470705-a56f4780-4750-11e9-97c9-a771a9fc6831.png)
 NEG
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126795-0bc3ca00-3505-11e9-9569-760071f3671c.png)
+![image](https://user-images.githubusercontent.com/26174810/54470710-c041bc00-4750-11e9-9bea-0abdff504f9b.png)
 DEC
 
 ***
