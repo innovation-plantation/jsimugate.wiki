@@ -92,7 +92,7 @@ NOT
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126763-f64ea000-3504-11e9-8ef2-bacf77e6feb7.png)
+![image](https://user-images.githubusercontent.com/26174810/54470688-72c54f00-4750-11e9-9717-dcbf270c6033.png)
 INC
 
 ***
