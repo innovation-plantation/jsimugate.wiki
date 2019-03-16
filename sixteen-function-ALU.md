@@ -28,7 +28,10 @@ There are 16 functions in the ALU as follows:
 
 ***
 
-Simplified ALU Function diagrams
+The ALU function selection input bit pattern selects one of the following functions. 
+
+In the case where fewer than 8 input bits and fewer than 8 output bits are shown, 
+the pattern is repeated for 8 bits.
 
 ***
 
