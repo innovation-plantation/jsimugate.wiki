@@ -33,6 +33,8 @@ The ALU function selection input bit pattern selects one of the following functi
 In the case where fewer than 8 input bits and fewer than 8 output bits are shown, 
 the pattern is repeated for 8 bits.
 
+Note that this ALU does not have an internal carry bit, so if desired, a carry could be stored externally.
+
 ***
 
 ![image](https://user-images.githubusercontent.com/26174810/53126495-598c0280-3504-11e9-9c4b-c38b49d0cf8d.png)
