@@ -1,7 +1,7 @@
 # jSimuGate <sub>Educational Logic Simulation Software</sub>
 ###  [ 📥 Download jSimuGate  📥  ](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar)   for [[std_logic]] simulation and more.
 
-From transistors and diodes to ALUs and static RAM, create circuits by dragging components from the parts bin. To create or remove a wire, drag between the two pins that it connects. Add wires in parallel using double (up to another pin) and triple clicks (for an entire bus).
+From transistors and diodes to ALUs and static RAM, create circuits by dragging components from the parts bin. To create or remove a wire, drag between the two pins that it connects. Add or remove additional wires in parallel using double (up to another pin) and triple clicks (for an entire bus).
 
 ## Logic gates
 
