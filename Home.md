@@ -1,7 +1,7 @@
 # jSimuGate <sub>Educational Logic Simulation Software</sub>
 ###  [ 📥 Download jSimuGate  📥  ](https://github.com/innovation-plantation/jsimugate/raw/master/jsimugate.jar)   for [[std_logic]] simulation and more.
 
-To create a component, drag it from the parts bin. To remove it, return it to the parts bin. To create or remove a wire, drag between the two pins that it connects.
+From transistors and diodes to ALUs and static RAM, create circuits by dragging components from the parts bin. To create or remove a wire, drag between the two pins that it connects. Double or tripple-click for parallel wires.
 
 ## Logic gates
 
