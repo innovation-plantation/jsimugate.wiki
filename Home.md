@@ -74,3 +74,11 @@ The simulator uses std_logic levels to simulate the circuit, and as such, the be
 As an example of unrealistic behavior, storing data in a loop of diodes can be done in simulation, since no voltage drop is realized across the idealized diodes used in simulation. Real world diodes would not have any such memory capability.
 
 In another example, a transistor output at the collector with an unknown output that is limited to 2 values 0 or Z, but simulation outputs X.  That behavior could prevent the output from being pulled low externally, where in a real circuit it could be pulled low. This affects the simplest implementation of a flip flop using transistors for push-pull logic. 
+
+## Capabilities
+
+The simulator is suitable for educational microprocessor / microcontroller design. In this example prototype,
+the unconditional jump, move immediate data to register, and output instructions are implemented, but there
+is no ALU or associated instructions, or register-to-register instructions yet.
+ 
+![image](https://user-images.githubusercontent.com/26174810/54793700-bce28080-4be7-11e9-91d6-4505afc71aed.png)
