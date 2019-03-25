@@ -37,22 +37,22 @@ Note that this ALU does not have an internal carry bit, so if desired, a carry c
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126495-598c0280-3504-11e9-9c4b-c38b49d0cf8d.png)
+![image](https://user-images.githubusercontent.com/26174810/54952126-4c8a7680-4ee9-11e9-9d62-d00f710bcfdd.png)
 CLR
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126533-73c5e080-3504-11e9-9b0b-da8e58f763fe.png)
+![image](https://user-images.githubusercontent.com/26174810/54952191-704dbc80-4ee9-11e9-90dc-b816c26f8e72.png)
 AND
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126563-80e2cf80-3504-11e9-9352-24f9d86b7cfb.png)
+![image](https://user-images.githubusercontent.com/26174810/54952229-8e1b2180-4ee9-11e9-96bb-870f23950e85.png)
 XOR
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53127913-9e656880-3507-11e9-92c7-5a0691f967bf.png)
+![image](https://user-images.githubusercontent.com/26174810/54952255-a723d280-4ee9-11e9-9c7c-fd575ed9d876.png)
 OR
 
 ***
@@ -77,22 +77,22 @@ SBB
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126675-c8695b80-3504-11e9-87c5-0e06d876bda8.png)
+![image](https://user-images.githubusercontent.com/26174810/54952318-ccb0dc00-4ee9-11e9-91bd-21586aed4e0a.png)
 SHL
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126693-d28b5a00-3504-11e9-9010-38e8e75233c1.png)
+![image](https://user-images.githubusercontent.com/26174810/54952352-e2260600-4ee9-11e9-967f-7903e6582034.png)
 RLC
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126712-de771c00-3504-11e9-884e-afb6b70e2b63.png)
+![image](https://user-images.githubusercontent.com/26174810/54952391-f79b3000-4ee9-11e9-9226-985b8f6372b2.png)
 SHR
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126737-e9ca4780-3504-11e9-99bc-f6d95ec786e6.png)
+![image](https://user-images.githubusercontent.com/26174810/54952424-0f72b400-4eea-11e9-9a78-95ea4416f0f8.png)
 NOT
 
 ***
@@ -112,6 +112,5 @@ DEC
 
 ***
 
-
-![image](https://user-images.githubusercontent.com/26174810/53126821-154d3200-3505-11e9-9061-20b8f81336b7.png)
+![image](https://user-images.githubusercontent.com/26174810/54952469-2addbf00-4eea-11e9-8722-eb57f93873c2.png)
 XFER
