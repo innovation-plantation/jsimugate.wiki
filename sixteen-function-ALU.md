@@ -30,7 +30,7 @@ There are 16 functions in the ALU as follows:
 
 The ALU function selection input bit pattern selects one of the following functions. 
 
-Note that this ALU does not have an internal carry bit, so if desired, a carry could be stored externally.
+Note that this ALU does not have an internal carry bit, so a carry should be stored externally.
 
 ***
 
