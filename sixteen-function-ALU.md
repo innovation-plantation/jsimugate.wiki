@@ -59,7 +59,7 @@ ADD
 
 ***
 
-![image](https://user-images.githubusercontent.com/26174810/53126612-9c4dda80-3504-11e9-837e-36bb7aace989.png)
+![image](https://user-images.githubusercontent.com/26174810/56007484-95c22080-5c74-11e9-9aa4-216775e8114d.png)
 ADC
 
 ***
