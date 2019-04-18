@@ -44,8 +44,8 @@ RAM, [[ROM]], [[flip-flops]], latched buffers for one or more bits are included,
 * U is output when output is enabled for unknown / uninitialized values in edge triggered memory components. 
 * Z is output when the output is disabled, otherwise the output is normally 1 or 0.
 * The technology of a part can change the normal outout. For example,
- * Standard TTL technology outputs H,0 instead of 1,0 values.
- * Standard open collector technology outputs Z,0 instead of 1,0 values.
+-   Standard TTL technology outputs H,0 instead of 1,0 values.
+-   Standard open collector technology outputs Z,0 instead of 1,0 values.
 ## Combinatorial logic components
 
 Multiplexers, demultiplexers, a decoder, an [[adder]], and a [[sixteen-function ALU]] are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
