@@ -41,7 +41,8 @@ The same technique also works for creating groups of wires in parallel. After ro
 RAM, [[ROM]], [[flip-flops]], latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The [[level triggered D flip-flops]] and [[edge triggered D flip-flops]] can be adjusted to custom size data latches.
 ![image](https://user-images.githubusercontent.com/26174810/51022892-92aa7d80-1529-11e9-8ce9-8a1c24b1223c.png)
 * X is output when output is enabled while an address selection or trigger signal is invalid.
-* U is output when output is enabled for unknown / uninitialized values in edge triggered memory components. 
+* U is output when output is enabled for unknown / uninitialized values 
+<br> in ROM or in edge triggered memory components. 
 * Z is output when the output is disabled, otherwise the output is normally 1 or 0.
 <br> The technology of a part can change the normal outout. For example,
     - Standard TTL technology outputs H,0 instead of 1,0 values.
