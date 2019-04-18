@@ -40,9 +40,9 @@ The same technique also works for creating groups of wires in parallel. After ro
 
 RAM, [[ROM]], [[flip-flops]], latched buffers for one or more bits are included, along with a register-file for eight-bit registers, each having eight bits. The [[level triggered D flip-flops]] and [[edge triggered D flip-flops]] can be adjusted to custom size data latches.
 ![image](https://user-images.githubusercontent.com/26174810/51022892-92aa7d80-1529-11e9-8ce9-8a1c24b1223c.png)
-* U is output for unknown / uninitialized values in edge triggered memory components. 
 * X is output when output is enabled while an address selection or trigger signal is invalid.
-* Z is output when the output is not enabled, otherwise the output is normally 1 or 0.
+* U is output when output is enabled for unknown / uninitialized values in edge triggered memory components. 
+* Z is output when the output is disabled, otherwise the output is normally 1 or 0.
 ## Combinatorial logic components
 
 Multiplexers, demultiplexers, a decoder, an [[adder]], and a [[sixteen-function ALU]] are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
