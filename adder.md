@@ -1,3 +1,3 @@
+Circuit for an eight-bit adder with carry
+![image](https://user-images.githubusercontent.com/26174810/56447862-85c6c400-62a6-11e9-8ba4-3aba481d8aa5.png)
 
-Circuit for a four-bit adder
-![image](https://user-images.githubusercontent.com/26174810/52826576-8e600b80-3065-11e9-8e53-3b7849fa2684.png)
