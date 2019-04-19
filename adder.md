@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/26174810/56448072-1225b680-62a8-11e9-8f3d-fe46b10b387d.png)
+![image](https://user-images.githubusercontent.com/26174810/56448133-81030f80-62a8-11e9-9be6-edda5df5d001.png)
 
 
 Circuit for an eight-bit adder with carry
