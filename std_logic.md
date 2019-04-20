@@ -33,7 +33,7 @@ Two other signal values, cyan-colored "U" is for uninitialized values, and green
 
 "-" should not appear in circuits unless it is forced on input pins.  
 
-"U" values are used to represent ROM locations that have not been programmed, or volatile memory that has not yet been written since powerup.
+"U" values are used to represent ROM locations that haven't been programmed, or volatile memory cells that have not yet been written since powerup.
 
 ## More than std_logic: Augmented std_logic values
 
