@@ -29,11 +29,11 @@ L is like H except with reversed polarity. In other words, the pull-down resisto
 
 Two other signal values, cyan-colored "U" is for uninitialized values, and green colored "-" is for don't care values. 
 
-"U" values are used to represent ROM locations that have not been programmed, or volatile memory that has not yet been written since powerup.
+![image](https://user-images.githubusercontent.com/26174810/52251196-aaaebc00-289f-11e9-841a-278c89f86ded.png)
 
 "-" should not appear in circuits unless it is forced on input pins.  
 
-![image](https://user-images.githubusercontent.com/26174810/52251196-aaaebc00-289f-11e9-841a-278c89f86ded.png)
+"U" values are used to represent ROM locations that have not been programmed, or volatile memory that has not yet been written since powerup.
 
 ## More than std_logic: Augmented std_logic values
 
