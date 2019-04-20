@@ -5,7 +5,7 @@ Circuit for an eight-bit adder with carry
 
 Truth table for two bit adder with carry
 
-| A<sub>msb</sub> | A<sub>lsb</sub> | |  B<sub>msb</sub> | B<sub>lsb</sub> | C<sub>in</sub> | C<sub>out</sub> | msb<sub>out</sub> | lsb<sub>out</sub> |
+| A<sub>msb</sub> | A<sub>lsb</sub> | B<sub>msb</sub> | B<sub>lsb</sub> | C<sub>in</sub> | C<sub>out</sub> | msb<sub>out</sub> | lsb<sub>out</sub> |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | 
 | **0** | **0** | **0** | **0** | **0** | 0 | 0 | 0 |
 | **0** | **0** | **0** | **0** | **1** | 0 | 0 | 1 |
@@ -39,3 +39,7 @@ Truth table for two bit adder with carry
 | **1** | **1** | **1** | **0** | **1** | 1 | 1 | 0 |
 | **1** | **1** | **1** | **1** | **0** | 1 | 1 | 0 |
 | **1** | **1** | **1** | **1** | **1** | 1 | 1 | 1 |
+
+| X |  | Y |
+| == | == | == |
+| A |   | C |
