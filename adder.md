@@ -1,7 +1,10 @@
 ![image](https://user-images.githubusercontent.com/26174810/56448133-81030f80-62a8-11e9-9be6-edda5df5d001.png)
 
 Circuit for an eight-bit adder with carry
-![image](https://user-images.githubusercontent.com/26174810/56447862-85c6c400-62a6-11e9-8ba4-3aba481d8aa5.png)
+![image](https://user-images.githubusercontent.com/26174810/56449073-efe46680-62b0-11e9-87f8-be56c054ed8e.png)
+
+Circuit for a two-bit adder with carry
+![image](https://user-images.githubusercontent.com/26174810/56449089-17d3ca00-62b1-11e9-9a5f-8c4c62c9b83d.png)
 
 Truth table for two bit adder with carry
 
