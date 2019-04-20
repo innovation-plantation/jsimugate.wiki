@@ -3,6 +3,8 @@
 Circuit for an eight-bit adder with carry
 ![image](https://user-images.githubusercontent.com/26174810/56449073-efe46680-62b0-11e9-87f8-be56c054ed8e.png)
 
+A ripple-carry adder circuit is constructed using [[xor]] gates and [[majority]] gates. 
+
 Circuit for a two-bit adder with carry
 ![image](https://user-images.githubusercontent.com/26174810/56449089-17d3ca00-62b1-11e9-9a5f-8c4c62c9b83d.png)
 
