@@ -4,6 +4,6 @@ Multiplexer symbol:
 
 Multiplexer circuit:
 
-![image](https://user-images.githubusercontent.com/26174810/56454598-f2fe4780-62ee-11e9-9de5-71119485154e.png)
+![image](https://user-images.githubusercontent.com/26174810/56454604-0c06f880-62ef-11e9-8c08-1cd3958566d3.png)
 
 
