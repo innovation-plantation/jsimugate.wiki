@@ -11,12 +11,13 @@ Truth table
 |**-**|**1**|**-**|**-**||**1**|**0**||1|  
 |**1**|**-**|**-**|**-**||**1**|**1**||1|  
 
+A multiplexer transfers data from the selected pin to the output pin.
 
-Multiplexer symbol:
+Multiplexer symbol
 
 ![image](https://user-images.githubusercontent.com/26174810/56454591-d6620f80-62ee-11e9-8d7f-6098f179db21.png)
 
-Multiplexer circuit:
+Multiplexer circuit
 
 ![image](https://user-images.githubusercontent.com/26174810/56454604-0c06f880-62ef-11e9-8c08-1cd3958566d3.png)
 
