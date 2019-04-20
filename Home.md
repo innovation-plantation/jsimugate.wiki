@@ -49,7 +49,7 @@ RAM, [[ROM]], [[flip-flops]], latched buffers for one or more bits are included,
     - Standard open collector technology outputs Z,0 instead of 1,0 values.
 ## Combinatorial logic components
 
-Multiplexers, demultiplexers, a decoder, an [[adder]], and a [[sixteen-function ALU]] are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
+A [[multiplexer]], a [[demultiplexer]], a [[decoder]], an [[adder]], and a [[sixteen-function ALU]] are provided. Except for the ALU and adder, they can all can be adjusted to custom size.
 ![image](https://user-images.githubusercontent.com/26174810/51023138-4449ae80-152a-11e9-8f42-5823109b0456.png)
 ## Clock and counter components
 
