@@ -43,4 +43,4 @@ Truth table for two bit adder with carry
 
 | X | x | Y |
 | :--: | :--: | :--: |
-| A |  x | C |
+| A |    | C |
