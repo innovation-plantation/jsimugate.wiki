@@ -45,7 +45,7 @@ In additional to std_logic values, I define my own weak set of signals for the p
 | Orange (unknown) | X      | W    | M       | Z (purple) |
 | Black (low)      | 0      | L    | N       |            |
 
-*Weaker signals are non-standard
+*Weaker signals are non-standard (**Y**es, **M**aybe, **N**o)
 
 ![image](https://user-images.githubusercontent.com/26174810/52251096-412ead80-289f-11e9-96de-32d45c8e4ffe.png)
 
