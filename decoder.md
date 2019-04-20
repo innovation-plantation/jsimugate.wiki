@@ -7,7 +7,7 @@ Truth table
 |**1**|**0**||0|1|0|0|  
 |**1**|**1**||1|0|0|0|  
 
-A decoder sets the output pin corresponding to the binary code on the input pins.
+A decoder sets the output pin corresponding to the binary code on the input pins, while clearing all other output pins.
 
 Decoder symbol
 
