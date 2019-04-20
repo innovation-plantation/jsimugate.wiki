@@ -1,4 +1,5 @@
 Truth table
+
 | S<sub>msb</sub> | S<sub>lsb</sub> | | Y<sub>3</sub> |  Y<sub>2</sub> |  Y<sub>1</sub> |  Y<sub>0</sub> | 
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 |**0**|**0**||0|0|0|1|  
