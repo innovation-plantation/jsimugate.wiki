@@ -2,36 +2,34 @@
 
 There are 16 functions in the ALU as follows:
 
-        FUNCTION( sets_carry_flag , function ) /// select bits
+        FUNCTION_NAME( function_definition ) /// select bits
 
-        CLR(true, (a, b) -> 0), ///////////// 0 0 0 0
-        AND(false, (a, b) -> a & b), //////// 0 0 0 1
-        XOR(false, (a, b) -> a ^ b), //////// 0 0 1 0
-        OR(false, (a, b) -> a | b), ///////// 0 0 1 1
+        CLR((a, b) -> 0), //////////// 0 0 0 0
+        AND((a, b) -> a & b), //////// 0 0 0 1
+        XOR((a, b) -> a ^ b), //////// 0 0 1 0
+        OR((a, b) -> a | b), ///////// 0 0 1 1
 
-        ADD(true, (a, b) -> a + b), ///////// 0 1 0 0
-        ADC(true, (a, b) -> a + b + 1), ///// 0 1 0 1
-        SUB(true, (a, b) -> a - b), ///////// 0 1 1 0
-        SBB(true, (a, b) -> a - b - 1), ///// 0 1 1 1
+        ADD((a, b) -> a + b), ///////// 0 1 0 0
+        ADC((a, b) -> a + b + 1), ///// 0 1 0 1
+        SUB((a, b) -> a - b), ///////// 0 1 1 0
+        SBB((a, b) -> a - b - 1), ///// 0 1 1 1
 
-        SHL(true, (a, b) -> b << 1), //////// 1 0 0 0
-        RLC(true, (a, b) -> (b << 1) | 1), // 1 0 0 1
-        SHR(true, (a, b) -> b >> 1), //////// 1 0 1 0
-        NOT(false, (a, b) -> ~b), /////////// 1 0 1 1
+        SHL((a, b) -> b << 1), //////// 0 0 0 0
+        RLC((a, b) -> (b << 1) | 1), // 0 0 0 1
+        SHR((a, b) -> b >> 1), //////// 0 0 1 0
+        NOT((a, b) -> ~b), //////////// 0 0 1 1
 
-        INC(true, (a, b) -> b + 1), ///////// 1 1 0 0
-        NEG(true, (a, b) -> -b), //////////// 1 1 0 1
-        DEC(true, (a, b) -> b - 1), ///////// 1 1 1 0
-        XFER(false, (a, b) -> b), /////////// 1 1 1 1
+        INC((a, b) -> b + 1), ///////// 0 1 0 0
+        NEG((a, b) -> -b), //////////// 0 1 0 1
+        DEC((a, b) -> b - 1), ///////// 0 1 1 0
+        XFER((a, b) -> b), //////////// 1 1 1 1
 
-(These functions are for jSimuGate version 0.80 and higher)
+(These functions are for jSimuGate version 0.90 and higher)
 ***
 
 The ALU function selection input bit pattern selects one of the following functions. 
 
-Note that this ALU does not have an internal carry bit, so a carry should be stored externally.
-The carry output is set if bit 8 is on at the end of any operation with true for "sets_carry_flag".
-Otherwise carry is cleared. 
+The carry bit is set to bit 8 (the bit above the msb of the output) of the result for all operations except XFER. 
 
 ***
 
