@@ -2,7 +2,7 @@
 
 There are 16 functions in the ALU as follows:
 
-        FUNCTION( affects-carry flag? , function ) /// select bits
+        FUNCTION( sets-carry flag? , function ) /// select bits
 
         CLR(true, (a, b) -> 0), ///////////// 0 0 0 0
         AND(false, (a, b) -> a & b), //////// 0 0 0 1
