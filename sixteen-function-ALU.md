@@ -2,7 +2,7 @@
 
 There are 16 functions in the ALU as follows:
 
-        FUNCTION( sets-carry flag? , function ) /// select bits
+        FUNCTION( sets_carry_flag , function ) /// select bits
 
         CLR(true, (a, b) -> 0), ///////////// 0 0 0 0
         AND(false, (a, b) -> a & b), //////// 0 0 0 1
@@ -25,12 +25,13 @@ There are 16 functions in the ALU as follows:
         XFER(false, (a, b) -> b), /////////// 1 1 1 1
 
 (These functions are for jSimuGate version 0.80 and higher)
-
 ***
 
 The ALU function selection input bit pattern selects one of the following functions. 
 
 Note that this ALU does not have an internal carry bit, so a carry should be stored externally.
+The carry output is set if bit 8 is on at the end of any operation with true for "sets_carry_flag".
+Otherwise carry is cleared. 
 
 ***
 
