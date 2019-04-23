@@ -29,7 +29,7 @@ There are 16 functions in the ALU as follows:
 
 The ALU function selection input bit pattern selects one of the following functions. 
 
-As of version 0.90, The carry bit is set to bit 8 (the bit above the msb of the output) of the result for all operations except XFER. 
+As of version 0.90, The carry bit is set to bit 8 (the bit above the msb of the output) of the result for all operations. 
 
 ***
 
