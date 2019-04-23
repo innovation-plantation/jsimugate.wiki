@@ -24,12 +24,12 @@ There are 16 functions in the ALU as follows:
         DEC((a, b) -> b - 1), ///////// 0 1 1 0
         XFER((a, b) -> b), //////////// 1 1 1 1
 
-(These functions are for jSimuGate version 0.90 and higher)
+(These functions are for jSimuGate version 0.80 and higher)
 ***
 
 The ALU function selection input bit pattern selects one of the following functions. 
 
-The carry bit is set to bit 8 (the bit above the msb of the output) of the result for all operations except XFER. 
+As of version 0.90, The carry bit is set to bit 8 (the bit above the msb of the output) of the result for all operations except XFER. 
 
 ***
 
