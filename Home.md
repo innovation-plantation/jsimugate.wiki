@@ -91,4 +91,5 @@ no Register-to-register instruction in the micro-controller.
  
 ![image](https://user-images.githubusercontent.com/26174810/54793700-bce28080-4be7-11e9-91d6-4505afc71aed.png)
 
-![image](https://user-images.githubusercontent.com/26174810/56565558-65b82e80-654c-11e9-983f-f80e3acc3e64.png)
+![image](https://user-images.githubusercontent.com/26174810/56566611-cfd1d300-654e-11e9-85c1-11b2a95a918c.png)
+
