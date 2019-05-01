@@ -1,6 +1,6 @@
 Transistors come in two flavors: 
 * NPN 
-* * (arrow pointing outward, or "Not Pointing iN", or actually Negative, Positive, Negative) and PNP (arrow pointing inward). 
+  * (arrow pointing outward, or "Not Pointing iN", or actually Negative, Positive, Negative) and PNP (arrow pointing inward). 
 
 The pin with the arrow is called the emitter, the pin in the middle is the base, and the other pin, which we use as the output pin is the collector. 
 
