@@ -1,4 +1,8 @@
-Transistors come in two flavors: NPN (arrow pointing outward) and PNP (arrow pointing inward). The pin with the arrow is called the emitter, the pin in the middle is the base, and the other pin, which we use as the output pin is the collector. 
+Transistors come in two flavors: 
+* NPN 
+* * (arrow pointing outward, or "Not Pointing iN", or actually Negative, Positive, Negative) and PNP (arrow pointing inward). 
+
+The pin with the arrow is called the emitter, the pin in the middle is the base, and the other pin, which we use as the output pin is the collector. 
 
 ![image](https://user-images.githubusercontent.com/26174810/51784118-56aa1780-20e8-11e9-988f-b6fac91d90b2.png)
 
