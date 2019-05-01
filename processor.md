@@ -15,7 +15,8 @@ Multiple stages or phases added to each instruction will allow several steps per
 ![image](https://user-images.githubusercontent.com/26174810/57001589-3198cb00-6b55-11e9-9779-d0b10d81f8a4.png)
 
 ## v3
-Jump instruction: opcode 1100 0011 followed by Little Endian target address. c3 00 00 means jump to address zero. 
+Jump instruction: opcode 1100 0011 followed by Little Endian target address. 
+* c3 00 00 means jump to address zero. 
 
 ![image](https://user-images.githubusercontent.com/26174810/57001602-44ab9b00-6b55-11e9-8473-698a30b6b3e1.png)
 
