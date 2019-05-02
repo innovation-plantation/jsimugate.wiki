@@ -17,4 +17,4 @@ A _nand gate_ can be constructed using transistor-transistor logic, push-pull lo
 
 A single-input nand gate is the same as a [[not]] gate.
 
-To create an [[and]] gate, add a not gate to the output of a nand gate. 
+An [[and]] gate can be constructed by adding a not gate to the output of a nand gate.
