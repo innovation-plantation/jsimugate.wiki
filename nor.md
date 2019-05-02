@@ -16,3 +16,5 @@ A _nor gate_ can be constructed using transistor-transistor logic, push-pull log
 ![image](https://user-images.githubusercontent.com/26174810/53381480-f68bd880-3914-11e9-89a4-df1e7f3e1ea6.png)
 
 A single-input nor gate is the same as a [[not]] gate.
+
+An [[or]] gate can be constructed by adding a not gate to the output of a nor gate.
