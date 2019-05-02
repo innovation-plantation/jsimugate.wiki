@@ -30,9 +30,10 @@ Move immediate and out instructions.
 ## v5
 ALU instructions
 * ffff1rrr performs function ffff with register rrr
-* Some operations are unary, others are binary
+* Only uses register rrr at this point
     * INC r7 increments register 7
-    * SUB r7 subtracts register 7 from register 0 
+    * SUB r7 subtracts register 7 from register 7
+* TODO: implied accumulator register for binary operations
 
 ![image](https://user-images.githubusercontent.com/26174810/57001616-5a20c500-6b55-11e9-8518-f2490e48b4d2.png)
 
