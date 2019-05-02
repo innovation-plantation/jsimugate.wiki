@@ -15,4 +15,4 @@ A _majority gate_ can be constructed from _[[and]] gates_ and _[[or]] gates_.  T
 
 ![image](https://user-images.githubusercontent.com/26174810/52892968-c6d21900-313b-11e9-904f-b2957ced5ab1.png)
 
-A majority gate is useful for constructing an [[adder]].
+Majority gates in combination with xor gates are useful for constructing an [[adder]].
