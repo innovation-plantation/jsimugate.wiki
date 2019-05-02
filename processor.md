@@ -28,6 +28,12 @@ Move immediate and out instructions.
 ![image](https://user-images.githubusercontent.com/26174810/57001607-4f663000-6b55-11e9-96d7-f14c5b5493e8.png)
 
 ## v5
+ALU instructions
+* ffff1rrr performs function ffff with register rrr
+* Some operations are unary, others are binary
+    * INC r7 increments register 7
+    * SUB r7 subtracts register 7 from register 0 
+
 ![image](https://user-images.githubusercontent.com/26174810/57001616-5a20c500-6b55-11e9-8518-f2490e48b4d2.png)
 
 ## v6
