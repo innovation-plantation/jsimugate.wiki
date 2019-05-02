@@ -13,4 +13,6 @@ An _xor gate_ can be constructed from other gates such as _[[and]] gates_, _[[or
 
 ![image](https://user-images.githubusercontent.com/26174810/52893204-08fc5a00-313e-11e9-8e7a-3c204685729a.png)
 
+The function _A xor B_ is equal to _(A and not B) or (B and not A)_. 
+
 Since an xor gate determines if an odd number of bits are 1, it is useful for constructing an [[adder]].
