@@ -33,11 +33,13 @@ ALU instructions
 * Only uses register rrr at this point
     * INC r7 increments register 7
     * SUB r7 subtracts register 7 from register 7
-* TODO: implied accumulator register for binary operations
+* TODO: implied register for binary operations
 
 ![image](https://user-images.githubusercontent.com/26174810/57001616-5a20c500-6b55-11e9-8518-f2490e48b4d2.png)
 
 ## v6
+Register 0 is used as an implied operand register when performing binary ALU operations
+
 ![image](https://user-images.githubusercontent.com/26174810/57001623-6573f080-6b55-11e9-84ab-ece4948dfe6f.png)
 
 ## v7
