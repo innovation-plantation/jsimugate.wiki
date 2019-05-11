@@ -66,6 +66,10 @@ In addition, a seven segment display with a seven segment decoder, a keyboard an
 
 ![image](https://user-images.githubusercontent.com/26174810/51083201-0aa7ad80-16ba-11e9-93c0-6346b1430110.png)
 
+The TCP/IP Ports device provides live streaming sockets to the internet for live IoT connectivity.
+
+![image](https://user-images.githubusercontent.com/26174810/57565278-8fe45b80-7356-11e9-90f7-352d44b59121.png)
+
 ## Text Labels
 
 Text labels can be added to the drawing as if they were parts. Double-click the label to enter new text, just like programming the ROM components.
