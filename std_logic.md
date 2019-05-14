@@ -31,9 +31,10 @@ Two other signal values, cyan-colored "U" is for uninitialized values, and green
 
 ![image](https://user-images.githubusercontent.com/26174810/52251196-aaaebc00-289f-11e9-841a-278c89f86ded.png)
 
-"-" should not appear in circuits unless it is forced on input pins.  
 
 "U" values are used to represent ROM locations that haven't been programmed, or volatile memory cells that have not yet been written since powerup.
+
+"-" only appears when forced on input pins or if a majority gate is forced to have a tie after forcing an even number of inputs, but std_logic rules don't allow the signal to propagate to wires sith the '-' values. Instead, any connected wire value becomes 'X'.
 
 ## More than std_logic: Augmented std_logic values
 
