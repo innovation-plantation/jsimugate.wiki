@@ -34,7 +34,7 @@ Two other signal values, cyan-colored "U" is for uninitialized values, and green
 
 "U" values are used to represent ROM locations that haven't been programmed, or volatile memory cells that have not yet been written since powerup.
 
-"-" values mean the output value is not important. The "-" signal propagates as "X" through wires, even when "-" is forced (via input connector or with some effort via majority gate with an even number of pins).
+"-" values mean the output value is not important because inputs are not valid values. The "-" signal propagates as "X" through wires, not as "-", even when "-" is forced (via input connector or with some effort via majority gate with an even number of pins).
 
 ## More than std_logic: Augmented std_logic values
 
