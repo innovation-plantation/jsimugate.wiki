@@ -7,7 +7,7 @@ Only one instruction is supported: Output Immediate Byte (OUTI)
 
 
 
-`0000 0000 iiii iiii`  OUT immediate  (i = immediate byte data to be output)
+`0000 0000 iiii iiii`  **OUTI** *imm* (i = immediate byte data to be output)
 
 
 ## V2.0
