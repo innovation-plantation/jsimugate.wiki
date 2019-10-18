@@ -5,10 +5,9 @@
 
 Only one instruction is supported: Output Immediate Byte (OUTI)
 
-
-
 `0000 0000 iiii iiii`  **OUTI** *imm* (i = immediate byte data to be output)
 
+Program execution starts at address 1. (Address 0 is reserved for future interrupt vector)
 
 ## V2.0
 
