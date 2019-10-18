@@ -9,6 +9,7 @@ Only one instruction is supported: Output Immediate Byte (OUTI)
  Bits:
  0000 0000 iiii iiii  (i = byte to be output)
 '''
+
 ## V2.0
 
 
