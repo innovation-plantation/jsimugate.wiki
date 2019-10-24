@@ -10,6 +10,8 @@ Only one instruction is supported: Output Immediate Byte (OUTI)
 Program execution starts at address 1. (Address 0 is reserved for future interrupt vector)
 
 ## V2.0
+![image](https://user-images.githubusercontent.com/26174810/67529468-f84e9d00-f657-11e9-8e46-437065e0d2b0.png)
 
+Address 0 contains interrupt vector.
 
 
