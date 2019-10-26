@@ -18,7 +18,7 @@ Address 0 contains interrupt vector. Processor begins execution at address 1 upo
 
 ## V3.0
 
-![image](https://user-images.githubusercontent.com/26174810/67611812-b34e6780-f738-11e9-8364-d001431bd0ff.png)
+![image](https://user-images.githubusercontent.com/26174810/67612235-94ea6b00-f73c-11e9-9d1b-bc985f68b01c.png)
 
 `0000 0rrr`  **OUT** *reg*  (Outputs the value of the register to the display)
 
