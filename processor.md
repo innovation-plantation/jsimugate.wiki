@@ -14,4 +14,10 @@ Program execution starts at address 1. (Address 0 is reserved for future interru
 
 Address 0 contains interrupt vector.
 
+## V3.0
+
+![image](https://user-images.githubusercontent.com/26174810/67611812-b34e6780-f738-11e9-8364-d001431bd0ff.png)
+
+`0000 0rrr`  **OUT** *reg*  (Outputs the value of the register)
+
 
