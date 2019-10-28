@@ -44,6 +44,16 @@ Address 0 contains interrupt vector. Processor begins execution at address 1 upo
 Sample code:
 
 ```
+;;; SAMPLE PROGRAM 
+;;;
+;;; This is a sample program for the not-so-general-purpose
+;;; processor (runs on version V3.0)
+;;;
+;;; Continuously output a repeating series of characters 
+;;; like /\/\/\/\/\/...
+;;; In the event that a key is pressed, it will be
+;;; read by the ISR and displayed to the output device.
+  
 ORIGIN 0
 IVECT:                         ; interrupt vector
 [00] 40       SVC_KBD
