@@ -40,3 +40,26 @@ Address 0 contains interrupt vector. Processor begins execution at address 1 upo
 * Address 0 contains interrupt jump vector.
 
 * The processor begins executing at address 1 after reset.
+
+Sample code:
+
+```
+ORIGIN 0
+IVECT:                         ; interrupt vector
+[00] 40       SVC_KBD
+MAIN:                          ; main program entry point
+[01]  31      EI               ; enable interrupts
+[02]  41 2f   LDIMM R1, '/'    ; first character to output
+[04]  42 5c   LDIMM R2, '\'    ; second character to output
+[06]  40 08   LDIMM R0, LOOP   ; top of loop 
+ORIGIN 40
+LOOP:
+[08]  01      OUT R1           ; output first character
+[09]  02      OUT R2           ; output second character
+[0A]  20      JMP [R0]         ; loop back to output first character again
+SVC_KBD:
+[40]  13      IN R3            ; character is ready, read it from the keyboard
+[41]  03      OUT R3           ; output the character
+[42]  31      EI               ; re-enable interrupts (active after next instruction)
+[43]  27      JMP R7           ; return from interrupt       
+```
