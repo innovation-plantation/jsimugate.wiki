@@ -56,10 +56,13 @@ ORIGIN 40
 LOOP:
 [08]  01      OUT R1           ; output first character
 [09]  02      OUT R2           ; output second character
-[0A]  20      JMP [R0]         ; loop back to output first character again
+[0A]  20      JMP [R0]         ; loop back to output first 
+                               ;         character again
 SVC_KBD:
-[40]  13      IN R3            ; character is ready, read it from the keyboard
+[40]  13      IN R3            ; character is ready, 
+                               ;         read it from the keyboard
 [41]  03      OUT R3           ; output the character
-[42]  31      EI               ; re-enable interrupts (active after next instruction)
+[42]  31      EI               ; re-enable interrupts (active after 
+                               ;         next instruction)
 [43]  27      JMP R7           ; return from interrupt       
 ```
