@@ -79,6 +79,7 @@ SVC_KBD:
 
 ## V4.0 
 * Add an ALU with instructions to do each of the supported operations.
+  * if you choose to implement a two-byte instruction, save the second byte into an extended instruction register. 
   * Read a register, latch it to a latch before the ALU's A input
   * Read another register, latch it to a latch before the ALU's B input
   * Enable the output of the ALU back to the data bus with a 3-state buffer 
