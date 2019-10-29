@@ -82,6 +82,9 @@ SVC_KBD:
 * Add a flip flop external to the ALU to keep track of the carry flag
 * and feed it back into the ALU as appropriate
 (this ALU being entirely combinatorial has no internal carry flag storage)
+  * for example,
+    * the ADD instruction should feed zero into the ALU carry in bit
+    * THE ADC instruction should feed the carry into the ALU carry in bit
 
 ## V5.0
 
