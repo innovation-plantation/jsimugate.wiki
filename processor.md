@@ -79,6 +79,10 @@ SVC_KBD:
 
 ## V4.0 
 * Add an ALU with instructions to do each of the supported operations.
+  * Read a register, latch it to a latch before the ALU's A input
+  * Read another register, latch it to a latch before the ALU's B input
+  * Enable the output of the ALU back to the data bus with a 3-state buffer 
+  * Latch the result to the destination register
 * Add a flip flop external to the ALU to keep track of the carry flag for use after the instruction completes
 * and feed it back into the ALU as appropriate
 (this ALU being entirely combinatorial has no internal carry flag storage)
