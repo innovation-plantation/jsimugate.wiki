@@ -85,8 +85,12 @@ SVC_KBD:
   * for example,
     * the ADD instruction should feed zero into the ALU carry in bit
     * THE ADC instruction should feed the carry from the carry flip flop into the ALU carry in bit
+  * Use the MSB of the instruction to identify as ALU instruction 
+  * Design trade-offs to consider
+    * Longer instruction specifying more source/destination registers
+    * Shorter instruction with some implied registers
 
 ## V5.0
-
 * Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
 * Split address space to RAM and ROM, and implement LOAD/STORE instructions
+* Plan carefully how to allocate from the few unassigned opcodes that remain
