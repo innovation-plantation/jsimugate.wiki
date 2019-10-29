@@ -79,12 +79,12 @@ SVC_KBD:
 
 ## V4.0 
 * Add an ALU with instructions to do each of the supported operations.
-* Add a flip flop external to the ALU to keep track of the carry flag
+* Add a flip flop external to the ALU to keep track of the carry flag for use after the instruction completes
 * and feed it back into the ALU as appropriate
 (this ALU being entirely combinatorial has no internal carry flag storage)
   * for example,
     * the ADD instruction should feed zero into the ALU carry in bit
-    * THE ADC instruction should feed the carry into the ALU carry in bit
+    * THE ADC instruction should feed the carry from the carry flip flop into the ALU carry in bit
 
 ## V5.0
 
