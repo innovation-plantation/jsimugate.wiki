@@ -89,7 +89,7 @@ SVC_KBD:
   * Read another register, latch it to a latch before the ALU's B input
   * Enable the output of the ALU back to the data bus with a 3-state buffer 
   * Latch the result to the destination register
-  * Remember to control the register-file's register-select lines 
+  * Remember to control the register-file's register-select lines throughout the process
     * to switch between registers being read as the steps of the instruction progress
     * to pick which register to use for writing 
 * Add a flip flop external to the ALU to keep track of the carry flag for use after the instruction completes
