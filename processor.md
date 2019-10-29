@@ -79,6 +79,10 @@ SVC_KBD:
 
 ## V4.0 
 * Add an ALU with instructions to do each of the supported operations.
+  * Use the MSB of the instruction to identify as ALU instruction 
+  * Design trade-offs to consider
+    * Longer instruction specifying more source/destination registers
+    * Shorter instruction with some implied registers
   * if you choose to implement a two-byte instruction, save the second byte into an extended instruction register. 
   * Read a register, latch it to a latch before the ALU's A input
   * Read another register, latch it to a latch before the ALU's B input
@@ -93,10 +97,6 @@ SVC_KBD:
   * for example,
     * the ADD instruction should feed zero into the ALU carry in bit
     * THE ADC instruction should feed the carry from the carry flip flop into the ALU carry in bit
-  * Use the MSB of the instruction to identify as ALU instruction 
-  * Design trade-offs to consider
-    * Longer instruction specifying more source/destination registers
-    * Shorter instruction with some implied registers
 
 ## V5.0
 * Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
