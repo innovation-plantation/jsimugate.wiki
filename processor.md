@@ -100,4 +100,9 @@ SVC_KBD:
 ## V5.0
 * Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
 * Split address space to RAM and ROM, and implement LOAD/STORE instructions
+  * Use the msb of the address to select between ROM and RAM
+    * if 0: use ROM
+    * if 1: use RAM
+    * The ROM needs to have one fewer input pins for address.
+    * If reading and that msb bit is set, read from RAM instead
 * Plan carefully how to allocate opcodes for these operations from the few unassigned opcodes that remain
