@@ -80,6 +80,7 @@ SVC_KBD:
 ## V4.0 
 * Add an ALU with instructions to do each of the supported operations.
   * Use the MSB of the instruction to identify as ALU instruction 
+  * You can implement it as a single byte or double-byte instruction
   * Design trade-offs to consider
     * Longer instruction specifying more source/destination registers
     * Shorter instruction with some implied registers
