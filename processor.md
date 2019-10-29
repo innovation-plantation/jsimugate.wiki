@@ -84,8 +84,8 @@ SVC_KBD:
   * Enable the output of the ALU back to the data bus with a 3-state buffer 
   * Latch the result to the destination register
   * Remember to control the register-file's register-select lines 
-    * to pick which register to use for reading as necessary 
-    * to pick which register for writing 
+    * to switch between registers being read as the steps of the instruction progress
+    * to pick which register to use for writing 
 * Add a flip flop external to the ALU to keep track of the carry flag for use after the instruction completes
 * and feed it back into the ALU as appropriate
 (this ALU being entirely combinatorial has no internal carry flag storage)
