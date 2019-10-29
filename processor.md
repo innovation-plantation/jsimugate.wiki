@@ -93,4 +93,4 @@ SVC_KBD:
 ## V5.0
 * Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
 * Split address space to RAM and ROM, and implement LOAD/STORE instructions
-* Plan carefully how to allocate from the few unassigned opcodes that remain
+* Plan carefully how to allocate opcodes for these operations from the few unassigned opcodes that remain
