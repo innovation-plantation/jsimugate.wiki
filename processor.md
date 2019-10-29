@@ -76,3 +76,14 @@ SVC_KBD:
                                ;         next instruction)
 [43]  27      JMP R7           ; return from interrupt       
 ```
+
+## V4.0 
+* Add an ALU with instructions to do each of the supported operations.
+* Add a flip flop external to the ALU to keep track of the carry flag
+* and feed it back into the ALU as appropriate
+(this ALU being entirely combinatorial has no internal carry flag storage)
+
+## V5.0
+
+* Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
+* Split address space to RAM and ROM, and implement LOAD/STORE instructions
