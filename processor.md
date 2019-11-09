@@ -99,6 +99,14 @@ SVC_KBD:
     * the ADD instruction should feed zero into the ALU carry in bit
     * THE ADC instruction should feed the carry from the carry flip flop into the ALU carry in bit
 
+One possible implementation is this:
+
+![image](https://user-images.githubusercontent.com/26174810/68509602-6331d380-0215-11ea-9cb2-ec640727e3b4.png)
+
+Here R0 serves as the accumulator. So the ADD R2 instruction, for example, will add R2 to R0.
+
+This example also implements a move instruction that moves from the accumulator to another register.
+
 ## V5.0
 * Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
 * Split address space to RAM and ROM, and implement LOAD/STORE instructions
