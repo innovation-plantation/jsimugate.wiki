@@ -105,7 +105,56 @@ One possible implementation is this:
 
 Here R0 serves as the accumulator. So the ADD R2 instruction, for example, will add R2 to R0.
 
-This example also implements a move instruction that moves from the accumulator to another register.
+This example also implements a move instruction that moves from the accumulator to another register. 
+
+The supported opcodes in this example are:
+
+`0000 0rrr`  **OUT** *reg*  (Outputs the value of the register to the display)
+
+`0001 0rrr`  **IN** *reg*  (Inputs the value of the register from the keyboard)
+
+`0010 0rrr`  **JMPR** *reg*  (Jumps to the address contained in register)
+
+`0011 0000`  **DI**  (Disable Interrupt after next instruction)
+
+`0011 0001`  **EI**  (Enable Interrupt after next instruction)
+
+`0100 0rrr dddd dddd`  **LDIMM** *reg*, *data*  (Loads immediate data byte into register)
+
+`0111 0rrr`  **MOV** *reg*  (Moves the accumulator to the specified general purpose register)
+
+`1111 1rrr`  **XFER** *reg*  (Transfers the specified general purpose register to the accumulator) 
+
+`1000 0000`  **CLR**  (Update the accumulator with R<sub>0</sub> &larr; 0)
+
+`1000 1rrr`  **AND** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> AND R<sub>*r*</sub>)
+
+`1001 0rrr`  **XOR** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> XOR R<sub>*r*</sub>)
+
+`1001 1rrr`  **OR** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> OR R<sub>*r*</sub>)
+
+`1010 0rrr`  **ADD** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> + R<sub>*r*</sub>)
+
+`1010 1rrr`  **ADC** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> + R<sub>*r*</sub> + Carry)
+
+`1011 0rrr`  **SUB** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> - R<sub>*r*</sub>)
+
+`1011 1rrr`  **SBB** *reg*  (Update the accumulator with R<sub>0</sub> &larr; R<sub>0</sub> - R<sub>*r*</sub> - Carry)
+
+`1100 0000`  **SHL** (Shift the accumulator bits left, doubling its value)
+
+`1100 1000`  **RLC** (Rotate the accumulator bits right through the carry bit)
+
+`1101 0000`  **SHR** (Shift the accumulator bits right, halving its value)
+
+`1101 1000`  **NOT** (Invert the accumulator bits)
+
+`1110 0000`  **INC** (Increment the accumulator)
+
+`1110 1000`  **NEG** (Negate the accumulator)
+
+`1111 0000`  **DEC** (Decrement the accumulator)
+
 
 ## V5.0
 * Create conditional jump instructions to jump if carry flag is set or if ALU result is zero. 
