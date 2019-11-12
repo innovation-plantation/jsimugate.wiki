@@ -165,3 +165,5 @@ The supported opcodes in this example are:
     * The ROM needs to have one fewer input pins for address.
     * If reading and that msb bit is set, read from RAM instead
 * Plan carefully how to allocate opcodes for these operations from the few unassigned opcodes that remain
+
+![image](https://user-images.githubusercontent.com/26174810/68714882-dc4a6700-0544-11ea-9c85-b743064e2624.png)
