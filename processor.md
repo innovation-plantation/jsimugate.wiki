@@ -167,3 +167,11 @@ The supported opcodes in this example are:
 * Plan carefully how to allocate opcodes for these operations from the few unassigned opcodes that remain
 
 ![image](https://user-images.githubusercontent.com/26174810/68714882-dc4a6700-0544-11ea-9c85-b743064e2624.png)
+
+Possible load and store instructions:
+
+`0101 0rrr aaaa aaaa`  **STO** *reg* *addr*  (Stores the value of the register to the address)
+
+`0110 0rrr aaaa aaaa`  **LOAD** *reg* *addr* (Loads the value of the register from the address)
+
+Another possibility is to use a special purpose implied register such as R6 to always specify the address instead of immediate operand. What are the advantages/disadvantages of each approach?
