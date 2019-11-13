@@ -92,7 +92,7 @@ In another example, a transistor output at the collector with an unknown output 
 
 ## Capabilities
 
-The simulator is suitable for educational microprocessor / micro-controller design. In this example prototype,
+The simulator is suitable for educational micro-controller/[[processor]] design. In this example prototype,
 the unconditional jump, move immediate data to register, and output instructions are implemented, but the ALU
 has not yet been placed in the circuit, so the associated instructions are not yet implemented. There is also
 no Register-to-register instruction in the micro-controller.
