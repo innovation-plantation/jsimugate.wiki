@@ -170,9 +170,9 @@ The supported opcodes in this example are:
 
 Possible load and store instructions:
 
-`0101 0rrr`  **STO** *reg* (Stores the value of A0 to the address reg contains)
+`0101 0rrr`  **STO** *reg* (Store the value of A0 to the address designated by the specified register)
 
-`0101 1rrr`  **LOAD** *reg*  (Loads  the value of A0 from the address reg contains)
+`0101 1rrr`  **LOAD** *reg*  (Load the value of A0 from the address)
 
 Another possibility is to implement an 8-bit version of the instruction, where the address is in the specified register, and the data is the accumulator register's contents (R0).
 
