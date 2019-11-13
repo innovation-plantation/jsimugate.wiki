@@ -170,8 +170,14 @@ The supported opcodes in this example are:
 
 Possible load and store instructions:
 
-`0101 0rrr aaaa aaaa`  **STO** *reg* *addr*  (Stores the value of the register to the address)
+`0101 0rrr`  **STO** *reg* (Stores the value of A0 to the address reg contains)
 
-`0110 0rrr aaaa aaaa`  **LOAD** *reg* *addr* (Loads the value of the register from the address)
+`0101 1rrr`  **LOAD** *reg*  (Loads  the value of A0 from the address reg contains)
 
-Another possibility is to use a special purpose implied register such as R6 to always specify the address instead of immediate operand. What are the advantages/disadvantages of each approach?
+Another possibility is to implement an 8-bit version of the instruction, where the address is in the specified register, and the data is the accumulator register's contents (R0).
+
+ Possible jump instructions: 
+
+`0110 0rrr`  **JZ** *reg*  (Jump to the address if the ALU result is zero)
+
+`0110 1rrr`  **JC** *reg*  (Jump to the address if the carry flag is set)
