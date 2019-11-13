@@ -97,9 +97,6 @@ the unconditional jump, move immediate data to register, and output instructions
 has not yet been placed in the circuit, so the associated instructions are not yet implemented. There is also
 no Register-to-register instruction in the micro-controller.
  
-![image](https://user-images.githubusercontent.com/26174810/54793700-bce28080-4be7-11e9-91d6-4505afc71aed.png)
-
-
-![image](https://user-images.githubusercontent.com/26174810/56567404-8a160a00-6550-11e9-86e5-9747ffc1389e.png)
+![image](https://user-images.githubusercontent.com/26174810/68509602-6331d380-0215-11ea-9cb2-ec640727e3b4.png)
 
 
