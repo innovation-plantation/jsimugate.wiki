@@ -211,3 +211,4 @@ To implement the store instruction,
 
 `0110 1rrr`  **JC** *reg*  (Jump to the address if the carry flag is set)
 
+To implement conditional jump instructions, see how the unconditional jump was implemented, and also jump if it is a conditional jump and the condition is met. 
