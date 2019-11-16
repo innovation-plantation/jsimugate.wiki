@@ -174,10 +174,40 @@ Possible load and store instructions:
 
 `0101 1rrr`  **LOAD** *reg*  (Load the value of R0 from the address)
 
-Another possibility is to implement a 16-bit version of the instruction, where the address is in the specified as an immediate operand, and the data is the specified register's contents.
+(Another possibility is to implement a 16-bit version of the instruction, where the address is in the specified as an immediate operand, and the data is the specified register's contents.)
+
+To implement the load instruction, 
+* decode 101 as LDST
+* decode LDST AND FN0 as LOAD
+* on the DECODE phase, read the specified register R
+  * Activate the READ line of the register file (to the data bus)
+* On the EX0 phase
+  * latch that value (from the data bus) to a latch
+  * enable that latched value onto the address bus
+  * select the accumulator register R0 in the register file for writing
+  * read from the memory (to the data bus)
+* On the EX1 phase, write to register file.
+  * Activate the write line of the register file
+  * that writes data from the data bus to the selected register R0
+
+To implement the store instruction, 
+* 101 should already be decoded as as LDST
+* decode LDST AND NOT FN0 as STO
+* on the DECODE phase, read the specified register R
+  * Activate the READ line of the register file (to the data bus)
+* On the EX0 phase
+  * latch that value (from the data bus) to a latch
+  * enable that latched value onto the address bus
+  * select the accumulator register R0 in the register file for reading
+  * read from the register file (to the data bus)
+* On the EX1 phase, write to register file.
+  * Activate the write line of the memory 
+  * that writes data from the data bus to the selected address in memory
+
 
  Possible jump instructions: 
 
 `0110 0rrr`  **JZ** *reg*  (Jump to the address if the ALU result is zero)
 
 `0110 1rrr`  **JC** *reg*  (Jump to the address if the carry flag is set)
+
