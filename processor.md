@@ -62,12 +62,12 @@ MAIN:                          ; main program entry point
 [02]  41 2f   LDIMM R1, '/'    ; first character to output
 [04]  42 5c   LDIMM R2, '\'    ; second character to output
 [06]  40 08   LDIMM R0, LOOP   ; top of loop 
-ORIGIN 40
 LOOP:
 [08]  01      OUT R1           ; output first character
 [09]  02      OUT R2           ; output second character
 [0A]  20      JMP [R0]         ; loop back to output first 
                                ;         character again
+ORIGIN 40
 SVC_KBD:
 [40]  13      IN R3            ; character is ready, 
                                ;         read it from the keyboard
