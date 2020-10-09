@@ -6,12 +6,17 @@ In theory, TTL and open collector technologies could be built with the polaritie
 ### TTL Level outputs 
 
 Valid standard TTL Level outputs signals are either 0 (zero) or H (high). 0 is a strong signal and H is a weak signal.
+
+#### Not Gate
+
 A simple way to achieve these levels is using Resistor-Transistor-Logic (RTL). The output is pulled up by a resistor to make a H signal, 
 and when a 0 signal is desired, it is shorted out to logic-ground (forced to 0). This is typically done with a transistor. When the input to the 
 transistor is high, the strong 0 signal forces the weak H output to become 0. But when the input to the transistor is low, the transistor cuts
 off the path from the 0 to the output, allowing it to be a weak H output.
 
 ![image](https://user-images.githubusercontent.com/26174810/95550577-d6ebdb80-09a4-11eb-9530-76130f3953eb.png)
+
+#### Other logic gates
 
 Nand and Nor gates can be produced by using additional transistors in series or parallel. It is possible to build any logic gate with nand gates.
 Nor gates could a;sp be used to build any logic gate.
