@@ -10,6 +10,12 @@ Logic gates include [[and]], [[or]], [[not]], [[nand]], [[nor]], [[xor]], [[xnor
 
 You can also click on any inversion bubble to remove it, or click in its place to add one. These bubbles act as not-gates, and can be placed on any input or output pin of most gates.
 
+Increasing the number of inputs on an inputs on a buffer results in a buffer with more inputs and outputs. Note that the symbol has a triangular shape only for the single output device. Otherwise a rectangular shape is drawn.
+![image](https://user-images.githubusercontent.com/26174810/95548475-dd785400-09a0-11eb-9e23-aeed39516499.png)
+
+The same is true for the three state buffer. 
+![image](https://user-images.githubusercontent.com/26174810/95548323-7e1a4400-09a0-11eb-9be9-57059d47828c.png)
+
 Right-click a logic gate to apply DeMorgan's Theorem on it. Not-A-And-Not-B instantly becomes A-Nor-B 
 
 ![image](https://user-images.githubusercontent.com/26174810/51069403-99d99600-15d2-11e9-9d6b-c782d61448b3.png)
