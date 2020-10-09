@@ -3,6 +3,19 @@ Push-pull (CMOS), TTL, and open-collector are common technologies.
 In theory, TTL and open collector technologies could be built with the polarities reversed, so that PNP transistors are used instead of the more common NPN transistors. In practice, NPN is standard for TTL and open collector technologies, so reversed polarity is rarely used. 
 
 
+### TTL Level outputs 
+
+Valid standard TTL Level outputs signals are either 0 (zero) or H (high). 0 is a strong signal and H is a weak signal.
+A simple way to achieve these levels is using Resistor-Transistor-Logic (RTL). The output is pulled up by a resistor to make a H signal, 
+and when a 0 signal is desired, it is shorted out to logic-ground (forced to 0). This is typically done with a transistor. When the input to the 
+transistor is high, the strong 0 signal forces the weak H output to become 0. But when the input to the transistor is low, the transistor cuts
+off the path from the 0 to the output, allowing it to be a weak H output.
+
+![image](https://user-images.githubusercontent.com/26174810/95550577-d6ebdb80-09a4-11eb-9530-76130f3953eb.png)
+
+Nand and Nor gates can be produced by using additional transistors in series or parallel. It is possible to build any logic gate with nand gates.
+Nor gates could a;sp be used to build any logic gate.
+
 ### Push-Pull Logic
 
 An option to reverse the polarity of a group of transistors and pullup/pulldowns or voltage sources/grounds is available in the context menu by selecting and right-clicking a group of parts. When using PNP transistors together with NPN transistors, you can implement push-pull logic.
