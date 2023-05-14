@@ -9,7 +9,6 @@ The output of a _not gate_ (also called an _inverter_) is the opposite value of 
 
 A not gate can be built using a single transistor with resistor-transistor logic (simplification of transistor-transistor logic), or with two transistors using push-pull logic.
 
-![image](https://user-images.githubusercontent.com/26174810/52894314-7ebaf280-314b-11e9-9e0e-de40cb125a93.png)
 
 Symbol:
 
