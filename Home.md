@@ -83,9 +83,14 @@ Double-clicking the device allows the operator to enter either a port number (to
 
 This device is in experimental proof-of-concept stage. Features that should be added include back-off timing and more direct control and monitoring of sessions.  
 
-## Text Labels
+## Text Labels and Net Reference Labels 
 
 Text labels can be added to the drawing as if they were parts. Double-click the label to enter new text, just like programming the ROM components.
+
+![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/41c67125-cec9-40ae-a1e3-9da3ce4e5b7b)
+
+Signals connected to net reference labels with the same name are invisibly connected together, allowing reduced clutter for distant connections. 
+  
 
 ## Editing
 
