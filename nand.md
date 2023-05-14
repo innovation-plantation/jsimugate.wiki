@@ -18,7 +18,7 @@ Symbol:
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/c79b395f-a595-48f6-a58d-103e76108d26)
 
-RTL technology (TTL levels):
+Resistor-Transistor Logic (TTL Levels):
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/3c05ffdf-61ac-4e8c-8861-e986b9f020ec)
 
