@@ -13,11 +13,10 @@ Any other gate, and ultimately any combinatorial logic circuit can be constructe
 
 A _nand gate_ can be constructed using resistor-transistor logic (simplification of transistor-transistor logic), push-pull logic, or diode-transistor logic.
 
-![image](https://user-images.githubusercontent.com/26174810/53381339-8da46080-3914-11e9-9c87-6581f0cee769.png)
 
 Symbol:
 
-![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/9a8d3abb-8e97-452d-9b9c-4fc7cfbdd2fd)
+![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/c79b395f-a595-48f6-a58d-103e76108d26)
 
 RTL technology (TTL levels):
 
