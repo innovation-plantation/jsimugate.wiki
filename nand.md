@@ -26,7 +26,7 @@ Push-Pull Logic:
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/bdf5d9f8-7f02-48ae-8cad-830ecf1e7ef1)
 
-Diode-Transistor Logic
+Diode-Transistor Logic:
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/db321bfe-5423-47e3-9fd0-7138ffaf6c48)
 
