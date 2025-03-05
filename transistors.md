@@ -22,4 +22,10 @@ Otherwise, the collector acts as if it is disconnected, as indicated by the purp
 
 Transistors can be used to construct [[nand]] gates, [[nor]] gates, and [[not]] gates, which can be used to construct other gates and ultimately all logic combinatorial logic circuits.
 
-The transistors in this simulation all have resistors connected to the base. In a real circuit, a 10K value resistor could be used there to protect the base from strong signals. The color code for 10K resistor is brown-black-orange-gold. 2N3904 is a NPN switching transistor that could be used. 2N3906 is the corresponding PNP switching transistor. These transistors commonly come in packages that have a round side and a flat side. With the round side down and the pins pointing toward you, the leftmost pin is the emitter, the middle pin is the base, and the rightmost pin is the collector.
+Transistor-Transistor Logic [[TTL]] makes use of multiple-emitter transistors. They behave roughly as if all of their bases and collectors were tied together, so that in a TTL NPN nand gate, the output is high if any of the emitter inputs is low. Also, the output is low if all of the inputs are high.
+
+![image](https://github.com/user-attachments/assets/9071c996-7708-42c6-9d54-b8d264bc648a)
+
+In TTL, the collector of the input stage transistor feeds into the base of the output stage transistor.
+
+In RTL, the transistor has a resistor connected to the base input. In a real circuit, a 10K value resistor could be used there to protect the base from strong signals.  The color code for 10K resistor is brown-black-orange-gold. 2N3904 is a NPN switching transistor that could be used. 2N3906 is the corresponding PNP switching transistor. These transistors commonly come in packages that have a round side and a flat side. With the round side down and the pins pointing toward you, the leftmost pin is the emitter, the middle pin is the base, and the rightmost pin is the collector.
