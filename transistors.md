@@ -22,7 +22,11 @@ Otherwise, the collector acts as if it is disconnected, as indicated by the purp
 
 Transistors can be used to construct [[nand]] gates, [[nor]] gates, and [[not]] gates, which can be used to construct other gates and ultimately all logic combinatorial logic circuits.
 
-Transistor-Transistor Logic [[TTL]] makes use of multiple-emitter transistors. They behave roughly as if all of their bases and collectors were tied together, so that in a TTL NPN nand gate, the output is high if any of the emitter inputs is low. Also, the output is low if all of the inputs are high.
+Transistor-Transistor Logic [[TTL]] makes use of multiple-emitter transistors. They behave roughly as if all of their bases and collectors were tied together, so that in a TTL NPN nand gate, the output is high if any of the emitter inputs is low. 
+
+![image](https://github.com/user-attachments/assets/98c32da0-27ce-4d84-9e33-9b3a5cd76b9a)
+
+The output is low if all of the inputs are high.
 
 ![image](https://github.com/user-attachments/assets/9071c996-7708-42c6-9d54-b8d264bc648a)
 
