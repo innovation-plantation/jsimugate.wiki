@@ -47,3 +47,22 @@ Here is a nand gate in push-pull logic
 ![image](https://user-images.githubusercontent.com/26174810/53458937-0b7f6f00-39dc-11e9-9e07-9b4de041f4d1.png)
 
 The nand gate above uses series NPN transistors on the left between the output and ground, so the output goes high if the base inputs of both NPN transistors are simultaneously high. Parallel PNP transistors on the right go between the output and the voltage source, so the output goes high if the base input of either PNP transistor or the other is low.
+
+#### Designing a part using TTL
+
+![image](https://github.com/user-attachments/assets/25348d43-115c-4f88-b0f2-bd6e4cca4043)
+
+An XOR gate with two inputs is equivalent to (A AND NOT B) OR (B AND NOT A).
+
+![image](https://github.com/user-attachments/assets/86488eed-04ab-46a7-9dc2-943d3e9facb6)
+
+TTL is based on NAND and NOT gates, so DeMorgan is used for the conversion.
+
+![image](https://github.com/user-attachments/assets/ef3ee7f4-9b2c-4bf3-9e95-12bd8073248f)
+
+TTL logic builds each NAND or NOT gate with a pair of transistors.
+
+![image](https://github.com/user-attachments/assets/6852e58f-3aab-42ef-a96e-f9877bffd7bd)
+
+The finished circuit is a TTL technology implementation of the XOR gate.
+
