@@ -66,3 +66,4 @@ TTL logic builds each NAND or NOT gate with a pair of transistors.
 
 The finished circuit is a TTL technology implementation of the XOR gate.
 
+Additional complexity such as "totem pole outputs" can be added to optimize circuits for speed and signal strength which are not applicable to simplified digital logic simulation.
