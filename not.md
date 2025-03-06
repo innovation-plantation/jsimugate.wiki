@@ -14,11 +14,6 @@ Symbol:
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/06b9af45-be78-40df-96fd-2a4ef4f5ccbc)
 
-Transistor-Transistor Logic (TTL):
-
-![image](https://github.com/user-attachments/assets/5947061a-3a02-458c-9723-293aa1f5f0c0)
-
-
 Resistor-Transistor Logic (TTL Levels):
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/769f499b-3328-4c92-a9dd-7ddea4c08b78)
@@ -26,6 +21,11 @@ Resistor-Transistor Logic (TTL Levels):
 Push-Pull Logic:
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/c81fbd92-425a-498f-9dcc-ab0b06f527ae)
+
+Transistor-Transistor Logic (TTL):
+
+![image](https://github.com/user-attachments/assets/5947061a-3a02-458c-9723-293aa1f5f0c0)
+
 
 For TTL logic, [[nand]] or [[nor]] gates can be created by adding additional transistors in series or parallel. 
 
