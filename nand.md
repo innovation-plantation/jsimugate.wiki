@@ -34,8 +34,7 @@ Transistor-Transistor Logic (TTL):
 
 ![419554811-d42380b4-4d62-42aa-bc34-741744104559](https://github.com/user-attachments/assets/c494587c-a2ec-490f-8ea0-dcf02abfda3e)
 
-
-
+Combinations of TTL nand gates are typically used to construct other gates.
 
 A single-input nand gate is the same as a [[not]] gate.
 
