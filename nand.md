@@ -18,6 +18,11 @@ Symbol:
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/c79b395f-a595-48f6-a58d-103e76108d26)
 
+Transistor-Transistor Logic (TTL):
+
+![419554811-d42380b4-4d62-42aa-bc34-741744104559](https://github.com/user-attachments/assets/c494587c-a2ec-490f-8ea0-dcf02abfda3e)
+
+
 Resistor-Transistor Logic (TTL Levels):
 
 ![image](https://github.com/innovation-plantation/jsimugate/assets/26174810/3c05ffdf-61ac-4e8c-8861-e986b9f020ec)
