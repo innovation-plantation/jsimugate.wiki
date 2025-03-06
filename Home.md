@@ -4,7 +4,8 @@
 
 Version 0.990 now supports Transistor-Transistor Logic (TTL):
 
-![419554811-d42380b4-4d62-42aa-bc34-741744104559](https://github.com/user-attachments/assets/c494587c-a2ec-490f-8ea0-dcf02abfda3e)
+![image](https://github.com/user-attachments/assets/4906d4a8-6e37-484f-88cc-400948a52fc4)
+
 
 From transistors and diodes to ALUs and static RAM, create circuits by dragging components from the parts bin. To create or remove a wire, drag between the two pins that it connects. Add or remove additional wires in parallel using double (up to another pin) and triple clicks (for an entire bus). Scroll wheel modifies part size (or clock speed). jSimuGate can be used to quickly demo [[processor]] design.
 
