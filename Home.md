@@ -109,6 +109,35 @@ As an example of unrealistic behavior, storing data in a loop of diodes can be d
 
 In another example, a transistor output at the collector with an unknown output that is limited to 2 values 0 or Z, but simulation outputs X.  That behavior could prevent the output from being pulled low externally, where in a real circuit it could be pulled low. This affects the simplest implementation of a flip flop using transistors for push-pull logic. 
 
+## Contributions
+
+When checking in code, make sure that your commits are done in stages for each distinct contribution, and if the formatting or even whitespace changes, commit that separately so that your meaningful changes can easily be isolated. 
+
+Don't just open it in an IDE environment that reformats everything and make other changes at the same time. 
+
+### Using Eclipse
+
+When using eclipse for development, the splash screen is preserved using addsplash.jardesc file to produce the executable jar file. That file was generated initially by adding the splash screen image in the src folder, then editing the MANIFEST.MF file:
+
+    Manifest-Version: 1.0
+    Main-Class: jsimugate.JSimuGate
+    Class-Path: .
+    SplashScreen-Image: innovation-plantation.png
+
+Then:
+  - exported to a jar (didn't choose the runnable jar option because it doesn't allow modifying the MF file to add a splash screen) 
+  - manually checked jsimugate.jar and addsplash.desc when exporting
+  - selected the option to export all output folders for checked projects
+  - chose to save the description to /jsimugate/addsplash.jardesc 
+  - chose to use the manifest from the workspace file /jsimugate/classes/artifacts/MANIFEST.MF
+
+That created a runnable jar with a splash screen. Before doing all of that, I exported to a runnable jar to get the skeleton for the MANIFEST.MF file.
+Then I edited the MANIFEST.MF file to add the SplashScreen-Image declaration.
+
+### USING IntelliJ
+
+TBD - I used a process that involved running a .sh file when developing on linux but that doesn't work for Windows developers without hacks like MSYS or WSL or spinning up a VM, and I understand there's a simpler more portable way to include or preserve the existing .MF when building, which I am looking into. 
+
 ## Capabilities
 
 The simulator is suitable for educational micro-controller/[[processor]] design. In this example prototype,
