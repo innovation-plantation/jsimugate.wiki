@@ -145,6 +145,8 @@ That created a runnable jar with a splash screen.
 Mostly automatic, but it is important to choose to use the existing MF file and not create a new one overwriting the existing one.
 That is important because the MF tells the OS to use the splash screen while the jar loads. 
 
+I previously used a .sh file to generate the MANIFEST.MF file, but that seems unnecessary and unportable. I'm checking into the easier way.
+
 ## Capabilities
 
 The simulator is suitable for educational micro-controller/[[processor]] design. In this example prototype,
