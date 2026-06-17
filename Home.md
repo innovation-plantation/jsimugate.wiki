@@ -125,14 +125,20 @@ When using eclipse for development, the splash screen is preserved using addspla
     SplashScreen-Image: innovation-plantation.png
 
 Then:
-  - exported to a jar (didn't choose the runnable jar option because it doesn't allow modifying the MF file to add a splash screen) 
-  - manually checked jsimugate.jar and addsplash.desc when exporting
-  - selected the option to export all output folders for checked projects
-  - chose to save the description to /jsimugate/addsplash.jardesc 
-  - chose to use the manifest from the workspace file /jsimugate/classes/artifacts/MANIFEST.MF
+  - with the image innovation.png already in ~/git/jsimugate/src/innovation-plantation.png
+  - chose to export to a jar 
+    - Initially, I exported to a runnable jar to get the skeleton for the MANIFEST.MF file.
+    - Then I edited the MANIFEST.MF file to add the SplashScreen-Image declaration referencing the .png image.
+    - After that, I exported to a jar (not "runnable") to use the updated MANIFEST.MF file.
+      - Runnable jar option was not chosen because it doesn't allow modifying the MF file to add a splash screen,  
+      - The .jar file was exported to the folder ~/git/jsimugate/jsimugate.jar where it is picked up at github as the downloadable executable
+        - Eclipse automatically converted the path relative to the project /jsimugate/jsimugate.jar
+      - manually checked jsimugate.jar and addsplash.desc when exporting
+      - selected the option to export all output folders for checked projects
+      - chose to save the description to /jsimugate/addsplash.jardesc 
+     - chose to use the manifest from the workspace file /jsimugate/classes/artifacts/MANIFEST.MF
 
-That created a runnable jar with a splash screen. Before doing all of that, I exported to a runnable jar to get the skeleton for the MANIFEST.MF file.
-Then I edited the MANIFEST.MF file to add the SplashScreen-Image declaration.
+That created a runnable jar with a splash screen.
 
 ### USING IntelliJ
 
