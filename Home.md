@@ -142,7 +142,8 @@ That created a runnable jar with a splash screen.
 
 ### USING IntelliJ
 
-TBD - I used a process that involved running a .sh file when developing on linux but that doesn't work for Windows developers without hacks like MSYS or WSL or spinning up a VM, and I understand there's a simpler more portable way to include or preserve the existing .MF when building, which I am looking into. 
+Mostly automatic, but it is important to choose to use the existing MF file and not create a new one overwriting the existing one.
+That is important because the MF tells the OS to use the splash screen while the jar loads. 
 
 ## Capabilities
 
